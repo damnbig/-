@@ -120,6 +120,8 @@
     {"source": "/r/8e4b2a91/", "destination": "/r/8e4b2a91/index.html"},
     {"source": "/r/7f3a9c28", "destination": "/r/7f3a9c28/index.html"},
     {"source": "/r/7f3a9c28/", "destination": "/r/7f3a9c28/index.html"},
+    {"source":"/r/0d279509-2dfc-4e53-a81f-337e9b357946","destination":"/r/0d279509-2dfc-4e53-a81f-337e9b357946/index.html"},
+    {"source":"/r/0d279509-2dfc-4e53-a81f-337e9b357946/","destination":"/r/0d279509-2dfc-4e53-a81f-337e9b357946/index.html"},
     {
       "source": "/(.*)",
       "destination": "/index.html"
