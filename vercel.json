@@ -83,6 +83,31 @@
           "value": "nosniff"
         }
       ]
+    },
+    {
+      "source": "/r/f56aa056-3ab0-4be7-a0d6-d65feb88eacc(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store, max-age=0"
+        },
+        {
+          "key": "CDN-Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "Vercel-CDN-Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
     }
   ],
   "rewrites": [
@@ -205,6 +230,14 @@
     {
       "source": "/r/e06d1255-ea46-41d2-96b7-1d8e072140a1/",
       "destination": "/r/e06d1255-ea46-41d2-96b7-1d8e072140a1/index.html"
+    },
+    {
+      "source": "/r/f56aa056-3ab0-4be7-a0d6-d65feb88eacc",
+      "destination": "/r/f56aa056-3ab0-4be7-a0d6-d65feb88eacc/index.html"
+    },
+    {
+      "source": "/r/f56aa056-3ab0-4be7-a0d6-d65feb88eacc/",
+      "destination": "/r/f56aa056-3ab0-4be7-a0d6-d65feb88eacc/index.html"
     },
     {
       "source": "/(.*)",
