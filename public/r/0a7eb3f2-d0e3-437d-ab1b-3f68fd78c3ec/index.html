@@ -1,0 +1,2452 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <title>八字解密 · 乙亥男命</title>
+  <style>
+    /* =====================================================================
+       基础重置与 4 套精调纯色主题（云宣 / 杏仁 / 月白 / 松烟）
+    ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    :root {
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --font-serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+      --prose-size: 15.2px;
+
+      /* 主题 1：云宣 */
+      --bg-page: #FBFBF9;
+      --bg-surface: #FFFFFF;
+      --bg-tint: #F3F2EE;
+      --bg-chip: #F4F3EF;
+      --bg-deep: #1E1D1B;
+      --border-hair: rgba(22, 22, 24, 0.08);
+      --border-mid: rgba(22, 22, 24, 0.16);
+      --text-1: #161618;
+      --text-2: #444449;
+      --text-3: #8A8A90;
+      --accent: #2E7D5B;
+      --accent-soft: rgba(46, 125, 91, 0.10);
+      --warn: #C54437;
+      --warn-soft: rgba(197, 68, 55, 0.09);
+      --amber: #B27A28;
+      --amber-soft: rgba(178, 122, 40, 0.12);
+      --track-bg: rgba(22, 22, 24, 0.06);
+      --seal-red: #B83E32;
+      --mark-bg: rgba(46, 125, 91, 0.13);
+
+      --wx-water: #2E6FA3; --wx-wood: #2E8458; --wx-fire: #CC4B3E; --wx-earth: #A87444; --wx-metal: #C49635;
+    }
+
+    .theme-apricot {
+      --bg-page: #FAF5EC; --bg-surface: #FFFDF9; --bg-tint: #F1E9DC; --bg-chip: #F3ECE0; --bg-deep: #262019;
+      --border-hair: rgba(44, 34, 24, 0.085); --border-mid: rgba(44, 34, 24, 0.16);
+      --text-1: #231D17; --text-2: #544B41; --text-3: #928578;
+      --accent: #3B7356; --accent-soft: rgba(59, 115, 86, 0.10);
+      --warn: #BA4536; --warn-soft: rgba(186, 69, 54, 0.095);
+      --amber: #A67022; --amber-soft: rgba(166, 112, 34, 0.12);
+      --track-bg: rgba(44, 34, 24, 0.065); --seal-red: #B53D30;
+      --mark-bg: rgba(181, 61, 48, 0.11);
+      --wx-water: #2F6896; --wx-wood: #357D56; --wx-fire: #C4493B; --wx-earth: #9E6B3B; --wx-metal: #BA8C32;
+    }
+
+    .theme-celadon {
+      --bg-page: #F4F7F6; --bg-surface: #FCFDFD; --bg-tint: #E8F0ED; --bg-chip: #EBF2EF; --bg-deep: #182521;
+      --border-hair: rgba(20, 36, 31, 0.08); --border-mid: rgba(20, 36, 31, 0.15);
+      --text-1: #15211D; --text-2: #42534D; --text-3: #80918A;
+      --accent: #276E5A; --accent-soft: rgba(39, 110, 90, 0.10);
+      --warn: #C0473C; --warn-soft: rgba(192, 71, 60, 0.095);
+      --amber: #A97629; --amber-soft: rgba(169, 118, 41, 0.12);
+      --track-bg: rgba(20, 36, 31, 0.06); --seal-red: #B54136;
+      --mark-bg: rgba(39, 110, 90, 0.13);
+      --wx-water: #2B6D9E; --wx-wood: #28805B; --wx-fire: #C74C41; --wx-earth: #9E7248; --wx-metal: #B88E39;
+    }
+
+    .theme-ink {
+      --bg-page: #141413; --bg-surface: #1D1D1B; --bg-tint: #232320; --bg-chip: #272724; --bg-deep: #2B2A26;
+      --border-hair: rgba(242, 238, 230, 0.085); --border-mid: rgba(242, 238, 230, 0.18);
+      --text-1: #F0EDE5; --text-2: #B0ABA1; --text-3: #78746C;
+      --accent: #67B48B; --accent-soft: rgba(103, 180, 139, 0.16);
+      --warn: #E07060; --warn-soft: rgba(224, 112, 96, 0.15);
+      --amber: #DDA854; --amber-soft: rgba(221, 168, 84, 0.16);
+      --track-bg: rgba(255, 255, 255, 0.08); --seal-red: #D95B4D;
+      --mark-bg: rgba(103, 180, 139, 0.18);
+      --wx-water: #5EA4DB; --wx-wood: #59B886; --wx-fire: #E47062; --wx-earth: #CE9863; --wx-metal: #E2C169;
+    }
+
+    .font-large { --prose-size: 16.8px; }
+
+    html, body {
+      height: 100%;
+      width: 100%;
+      font-family: var(--font-sans);
+      background: #E6E4DF;
+      color: var(--text-1);
+      overflow: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .viewport-host {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 16px 58px;
+    }
+
+    .phone-stage {
+      position: relative;
+      width: 390px;
+      height: min(824px, calc(100vh - 72px));
+      border-radius: 34px;
+      overflow: hidden;
+      background: var(--bg-page);
+      box-shadow:
+        0 28px 80px rgba(20, 18, 15, 0.22),
+        0 2px 10px rgba(20, 18, 15, 0.09),
+        0 0 0 1px rgba(255, 255, 255, 0.45);
+      transition: width 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-radius 0.32s ease;
+    }
+
+    /* 电脑端一键切换「宽屏精读」，适合主理人/内行长文细看 */
+    .phone-stage.is-wide {
+      width: min(740px, calc(100vw - 40px));
+      height: min(880px, calc(100vh - 72px));
+      border-radius: 22px;
+    }
+
+    @media (max-width: 480px) {
+      .viewport-host { padding: 0; background: var(--bg-page); }
+      .phone-stage, .phone-stage.is-wide {
+        width: 100vw; height: 100dvh; border-radius: 0; box-shadow: none;
+      }
+    }
+
+    .desktop-hint {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 5px;
+      align-items: center;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.90);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(0, 0, 0, 0.07);
+      font-size: 12px;
+      color: #6E6E73;
+      z-index: 90;
+      white-space: nowrap;
+    }
+    .desktop-hint button {
+      border: none; background: transparent; color: #1D1D1F;
+      font-size: 12px; cursor: pointer; padding: 3px 9px; border-radius: 999px;
+    }
+    .desktop-hint button:hover { background: rgba(0, 0, 0, 0.06); }
+    .desktop-hint button.active-jump { background: #1D1D1F; color: #FFFFFF; }
+    .desktop-hint .hint-sep { width: 1px; height: 14px; background: rgba(0, 0, 0, 0.12); margin: 0 3px; }
+    @media (max-width: 600px) { .desktop-hint { display: none; } }
+
+    /* =====================================================================
+       第 1 & 2 屏（已验收定稿 · 粗麻太极 + 3D 阻尼锁 + 亲启）
+    ===================================================================== */
+    .ritual-layer {
+      position: absolute; inset: 0; z-index: 30; overflow: hidden;
+      transition: opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1), transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .ritual-layer.is-dismissed { opacity: 0; transform: scale(1.03); pointer-events: none; }
+
+    .unlock-screen {
+      position: absolute; inset: 0; z-index: 2;
+      background:
+        radial-gradient(ellipse at 50% 48%, rgba(20, 14, 12, 0.22) 0%, rgba(18, 12, 10, 0.56) 100%),
+        url('/r/bazi-v1-assets/screen2-linen-bg.jpg') center / cover no-repeat;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 132px 24px 120px; opacity: 1;
+    }
+    .unlock-header { text-align: center; margin-bottom: 18px; }
+    .unlock-title-wrap { display: inline-flex; align-items: flex-start; gap: 6px; }
+    .unlock-title {
+      font-family: var(--font-serif); font-size: 40px; font-weight: 700;
+      letter-spacing: 0.14em; padding-left: 0.14em; color: #77A283;
+      text-shadow: 0 2px 10px rgba(10, 8, 7, 0.45); line-height: 1.15;
+    }
+    .unlock-seal {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 19px; height: 22px; margin-top: 2px;
+      border: 1.2px solid rgba(178, 56, 42, 0.85); border-radius: 2px;
+      color: rgba(196, 68, 52, 0.92); font-family: var(--font-serif); font-size: 11px; line-height: 1;
+      background: rgba(24, 14, 12, 0.25);
+    }
+    .unlock-subtitle { margin-top: 10px; font-family: var(--font-serif); font-size: 13px; letter-spacing: 0.22em; color: rgba(242, 236, 224, 0.88); }
+    .cal-switch { margin-top: 14px; display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-serif); font-size: 13px; color: rgba(242, 236, 224, 0.48); }
+    .cal-switch button { background: none; border: none; font: inherit; color: inherit; cursor: pointer; padding: 2px 4px; }
+    .cal-switch button.is-active { color: #F4EFE5; border-bottom: 1px solid rgba(244, 239, 229, 0.72); }
+
+    .wheel-labels {
+      width: 100%; max-width: 318px; display: grid; grid-template-columns: 1.05fr 0.72fr 0.72fr 1.38fr;
+      padding: 0 22px; text-align: center; font-family: var(--font-serif); font-size: 13px;
+      color: rgba(242, 236, 224, 0.86); margin-bottom: 10px; letter-spacing: 0.1em;
+    }
+    .black-paper-lock {
+      position: relative; width: 100%; max-width: 318px; height: 184px;
+      background: radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.03), transparent 55%), linear-gradient(180deg, #161615 0%, #1C1B1A 50%, #151514 100%);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.56), 0 2px 6px rgba(0, 0, 0, 0.4), inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+      border-radius: 3px; overflow: hidden; display: grid; grid-template-columns: 1.05fr 0.72fr 0.72fr 1.38fr; padding: 0 22px;
+    }
+    .black-paper-lock.is-shake { animation: lockShake 0.42s ease; }
+    @keyframes lockShake { 0%, 100% { transform: translateX(0); } 22% { transform: translateX(-7px); } 48% { transform: translateX(7px); } 74% { transform: translateX(-4px); } }
+    .black-paper-lock::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.14; background-image: radial-gradient(rgba(255, 255, 255, 0.35) 0.5px, transparent 0.5px); background-size: 6px 6px; z-index: 4; }
+    .lock-band { position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); pointer-events: none; z-index: 5; border-top: 1px solid rgba(242, 236, 224, 0.09); border-bottom: 1px solid rgba(242, 236, 224, 0.09); background: rgba(255, 255, 255, 0.025); }
+    .lock-tick-left, .lock-tick-right { position: absolute; top: 50%; width: 15px; height: 2px; background: #6E9E7B; transform: translateY(-50%); border-radius: 1px; transition: transform 0.09s ease, background 0.12s ease; }
+    .lock-tick-left { left: 6px; transform-origin: left center; }
+    .lock-tick-right { right: 6px; transform-origin: right center; }
+    .black-paper-lock.is-ticking .lock-tick-left, .black-paper-lock.is-ticking .lock-tick-right { transform: translateY(-50%) scaleX(1.22); background: #92CA9F; }
+    .lock-fade-top, .lock-fade-bottom { position: absolute; left: 0; right: 0; height: 64px; pointer-events: none; z-index: 3; }
+    .lock-fade-top { top: 0; background: linear-gradient(180deg, rgba(21, 21, 20, 0.98) 0%, rgba(21, 21, 20, 0.62) 55%, transparent 100%); }
+    .lock-fade-bottom { bottom: 0; background: linear-gradient(0deg, rgba(21, 21, 20, 0.98) 0%, rgba(21, 21, 20, 0.62) 55%, transparent 100%); }
+    .wheel-col { position: relative; height: 184px; overflow: hidden; z-index: 2; border-right: 1px solid rgba(255, 255, 255, 0.05); touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; perspective: 420px; }
+    .wheel-col:active { cursor: grabbing; }
+    .wheel-col:last-of-type { border-right: none; }
+    .wheel-drum { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; }
+    .wheel-item { position: absolute; left: 0; right: 0; top: 50%; height: 44px; margin-top: -22px; display: flex; align-items: baseline; justify-content: center; gap: 3px; line-height: 44px; font-family: var(--font-serif); font-size: 19px; font-weight: 500; letter-spacing: 0.02em; color: #F6F1E7; white-space: nowrap; will-change: transform, opacity; backface-visibility: hidden; }
+    .wheel-item.is-selected { font-weight: 600; color: #FAF6EE; }
+    .wheel-item .shichen-sub { font-size: 11px; font-weight: 400; opacity: 0.56; }
+    .wheel-item.is-selected .shichen-sub { opacity: 0.85; color: #8CC09C; }
+    .lock-feedback { margin-top: 12px; min-height: 20px; font-size: 12px; color: rgba(242, 236, 224, 0.72); display: flex; align-items: center; gap: 8px; }
+    .lock-feedback button { background: none; border: none; color: #88BA96; font-size: 12px; text-decoration: underline; cursor: pointer; }
+    .unlock-btn { margin-top: 16px; min-width: 112px; height: 42px; padding: 0 26px; background: #141413; color: #F4EFE6; border: 1px solid rgba(244, 239, 230, 0.14); border-radius: 3px; font-family: var(--font-serif); font-size: 17px; letter-spacing: 0.34em; padding-left: calc(26px + 0.34em); box-shadow: 0 10px 22px rgba(0, 0, 0, 0.45); cursor: pointer; }
+    .unlock-btn:active { transform: scale(0.96); }
+
+    .taiji-wrap { position: absolute; inset: 0; z-index: 10; cursor: pointer; pointer-events: auto; }
+    .ritual-layer.is-parted .taiji-wrap { pointer-events: none; }
+    .taiji-intact { position: absolute; inset: 0; background: url('/r/bazi-v1-assets/cover-taiji.jpg') center / cover no-repeat; transition: opacity 0.06s linear; }
+    .ritual-layer.is-parted .taiji-intact { opacity: 0; }
+    .taiji-half-shadow { position: absolute; inset: 0; transition: transform 1.08s cubic-bezier(0.22, 1, 0.36, 1), filter 0.7s ease; will-change: transform; }
+    .taiji-half-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .taiji-top-img { clip-path: url(#clip-taiji-top); }
+    .taiji-bottom-img { clip-path: url(#clip-taiji-bottom); }
+    .ritual-layer.is-parted .taiji-top-wrap { transform: translateY(-55%); filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.52)); }
+    .ritual-layer.is-parted .taiji-bottom-wrap { transform: translateY(46%); filter: drop-shadow(0 -10px 18px rgba(0, 0, 0, 0.52)); }
+    .cover-whisper { position: absolute; left: 0; right: 0; bottom: 34px; z-index: 15; display: flex; flex-direction: column; align-items: center; gap: 8px; pointer-events: none; transition: opacity 0.35s ease; }
+    .ritual-layer.is-parted .cover-whisper { opacity: 0; }
+    .cover-whisper span { font-family: var(--font-serif); font-size: 13px; letter-spacing: 0.32em; padding-left: 0.32em; color: rgba(242, 236, 224, 0.72); }
+    .cover-whisper i { display: block; width: 1px; height: 22px; background: linear-gradient(180deg, rgba(242, 236, 224, 0.55), transparent); animation: breatheLine 2.4s ease-in-out infinite; }
+    @keyframes breatheLine { 0%, 100% { opacity: 0.3; transform: scaleY(0.8); } 50% { opacity: 0.9; transform: scaleY(1.08); } }
+
+    /* =====================================================================
+       第 3 屏：内行精排版 · 极简顶栏 + 阅读进度条 + 响应式精排容器
+    ===================================================================== */
+    .reading-screen {
+      position: absolute; inset: 0; z-index: 10;
+      background: var(--bg-page); color: var(--text-1);
+      overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch;
+      visibility: hidden; opacity: 0; pointer-events: none; transition: opacity 0.35s ease;
+    }
+    .reading-screen.is-visible { visibility: visible; opacity: 1; pointer-events: auto; }
+    .reading-screen::-webkit-scrollbar { display: none; }
+
+    .read-progress {
+      position: sticky; top: 0; z-index: 26; height: 2px; width: 100%;
+      background: transparent; pointer-events: none;
+    }
+    .read-progress-fill {
+      height: 100%; width: 0%; background: var(--seal-red);
+      transition: width 0.08s linear;
+    }
+
+    .top-bar {
+      position: sticky; top: 0; z-index: 22; height: 48px;
+      background: color-mix(in srgb, var(--bg-page) 93%, transparent);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-hair);
+      padding: 0 16px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .back-btn { border: none; background: transparent; color: var(--text-3); font-size: 12px; cursor: pointer; padding: 4px 2px; white-space: nowrap; }
+    .back-btn:hover { color: var(--text-1); }
+
+    .top-controls { display: flex; align-items: center; gap: 6px; }
+    .theme-seg {
+      display: inline-flex; align-items: center;
+      background: var(--bg-tint); padding: 2.5px; border-radius: 999px; gap: 1px;
+    }
+    .theme-seg button {
+      border: none; background: transparent; color: var(--text-3);
+      font-size: 11px; padding: 3.5px 7px; border-radius: 999px; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 3.5px; white-space: nowrap;
+    }
+    .theme-seg button.is-active {
+      background: var(--bg-surface); color: var(--text-1); font-weight: 600;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    }
+    .swatch-dot { width: 6.5px; height: 6.5px; border-radius: 50%; border: 1px solid rgba(0, 0, 0, 0.14); display: inline-block; }
+
+    .font-btn {
+      border: 1px solid var(--border-mid); background: var(--bg-surface); color: var(--text-2);
+      font-family: var(--font-serif); font-size: 11.5px; height: 25px; padding: 0 8px;
+      border-radius: 999px; cursor: pointer; white-space: nowrap;
+    }
+    .font-btn.is-active { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+
+    .sheet-inner {
+      max-width: 660px;
+      margin: 0 auto;
+    }
+
+    /* =====================================================================
+       卷首档案与「头号炸点 · 一眼定调」
+    ===================================================================== */
+    .dossier-head {
+      padding: 18px 20px 14px;
+    }
+    .dossier-kicker-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      margin-bottom: 10px;
+    }
+    .dossier-brand {
+      font-family: var(--font-serif); font-size: 11.5px; letter-spacing: 0.16em; color: var(--text-3);
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .mini-seal {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 17px; height: 17px; border: 1px solid var(--seal-red); color: var(--seal-red);
+      border-radius: 2px; font-size: 10px; line-height: 1; font-family: var(--font-serif);
+    }
+    .dossier-edition {
+      font-size: 10.5px; padding: 2px 8px; border-radius: 999px;
+      background: var(--bg-tint); color: var(--text-2); font-weight: 500;
+    }
+    .dossier-title {
+      font-family: var(--font-serif); font-size: 22px; font-weight: 600;
+      letter-spacing: 0.04em; color: var(--text-1); line-height: 1.38; margin-bottom: 8px;
+    }
+    .dossier-meta {
+      display: flex; flex-wrap: wrap; gap: 6px 12px;
+      font-size: 12px; color: var(--text-3); line-height: 1.5;
+    }
+    .dossier-meta b { color: var(--text-2); font-weight: 500; }
+
+    /* 头号炸点朱砂红线定调卡 */
+    .hammer-card {
+      margin: 16px 20px 0;
+      padding: 15px 16px 15px 17px;
+      border-radius: 12px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hair);
+      border-left: 3px solid var(--seal-red);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+    }
+    .hammer-top {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      margin-bottom: 8px;
+    }
+    .hammer-label {
+      font-family: var(--font-serif); font-size: 12px; font-weight: 600;
+      letter-spacing: 0.12em; color: var(--seal-red);
+    }
+    .conf-badge {
+      font-size: 10px; padding: 2px 8px; border-radius: 999px; font-weight: 600; white-space: nowrap;
+    }
+    .conf-badge.tier-1 { background: var(--warn-soft); color: var(--warn); }
+    .conf-badge.tier-2 { background: var(--amber-soft); color: var(--amber); }
+    .conf-badge.tier-3 { background: var(--bg-tint); color: var(--text-3); }
+
+    .hammer-headline {
+      font-family: var(--font-serif); font-size: 16.5px; font-weight: 600;
+      line-height: 1.54; color: var(--text-1); margin-bottom: 7px;
+    }
+    .hammer-body {
+      font-size: 13.5px; line-height: 1.76; color: var(--text-2);
+    }
+
+    /* =====================================================================
+       确定性原局盘面仪表台（四柱 + 五行 + 用忌闲铁序 + 阴阳双机关）
+    ===================================================================== */
+    .dash-section {
+      padding: 20px 20px 0;
+    }
+    .sec-micro-head {
+      display: flex; align-items: baseline; justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .sec-micro-title {
+      font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em; color: var(--text-1);
+    }
+    .sec-micro-sub { font-size: 11px; color: var(--text-3); }
+
+    /* 四柱详盘 */
+    .pillars-strip {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--border-mid); border-bottom: 1px solid var(--border-mid);
+      background: var(--bg-surface); border-radius: 10px; overflow: hidden;
+      border-left: 1px solid var(--border-hair); border-right: 1px solid var(--border-hair);
+    }
+    .pillar-col {
+      position: relative; display: flex; flex-direction: column; align-items: center;
+      padding: 13px 4px 12px; border-right: 1px solid var(--border-hair);
+    }
+    .pillar-col:last-child { border-right: none; }
+    .pillar-col.is-pillar-active { background: color-mix(in srgb, var(--accent-soft) 45%, var(--bg-surface)); }
+    .pillar-col.is-pillar-active::after {
+      content: ""; position: absolute; left: 22%; right: 22%; bottom: 0; height: 2px;
+      border-radius: 2px; background: var(--accent);
+    }
+    .pillar-tap-area {
+      width: 100%; border: none; background: transparent;
+      display: flex; flex-direction: column; align-items: center; cursor: pointer;
+    }
+    .pillar-head { font-size: 10.5px; color: var(--text-3); letter-spacing: 0.08em; margin-bottom: 3px; }
+    .pillar-shishen { font-size: 10.5px; color: var(--text-2); margin-bottom: 6px; font-weight: 500; }
+    .pillar-gz {
+      display: flex; flex-direction: column; align-items: center; gap: 4px;
+      font-family: var(--font-serif); font-size: 30px; font-weight: 600; line-height: 1.06;
+    }
+    .el-water { color: var(--wx-water); } .el-wood { color: var(--wx-wood); }
+    .el-fire { color: var(--wx-fire); } .el-earth { color: var(--wx-earth); } .el-metal { color: var(--wx-metal); }
+    .pillar-zizuo { font-size: 10px; color: var(--text-3); margin-top: 6px; letter-spacing: 0.04em; }
+    .pillar-self-mark {
+      position: absolute; top: 7px; right: 6px; font-size: 9px; color: var(--seal-red);
+      border: 1px solid color-mix(in srgb, var(--seal-red) 45%, transparent);
+      border-radius: 3px; padding: 0 3px; line-height: 1.35; font-family: var(--font-serif);
+    }
+    .shensha-stack { margin-top: 9px; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; }
+    .shensha-pill {
+      border: 1px solid var(--border-hair); background: var(--bg-chip); color: var(--text-2);
+      font-size: 10px; padding: 3px 6.5px; border-radius: 999px; cursor: pointer; white-space: nowrap;
+    }
+    .shensha-pill.is-key {
+      border-color: color-mix(in srgb, var(--accent) 32%, transparent);
+      color: var(--accent); background: var(--accent-soft);
+    }
+    .shensha-pill.is-warn-tag {
+      border-color: color-mix(in srgb, var(--warn) 34%, transparent);
+      color: var(--warn); background: var(--warn-soft);
+    }
+    .shensha-pill.is-active { background: var(--text-1); border-color: var(--text-1); color: var(--bg-page); font-weight: 500; }
+
+    .info-drawer {
+      margin-top: 10px; padding: 12px 14px; border-radius: 11px;
+      background: var(--bg-tint); font-size: 13px; line-height: 1.74; color: var(--text-2);
+    }
+    .info-drawer-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
+    .info-drawer-title { font-size: 13px; font-weight: 600; color: var(--text-1); }
+    .info-badge { font-size: 10px; padding: 1.5px 7px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 500; white-space: nowrap; }
+    .info-badge.is-warn { background: var(--warn-soft); color: var(--warn); }
+
+    /* 五行能量条 */
+    .wx-list { display: flex; flex-direction: column; gap: 2px; }
+    .wx-row {
+      display: grid; grid-template-columns: 36px 1fr 40px 44px; align-items: center; gap: 10px;
+      padding: 7.5px 10px; margin: 0 -10px; border-radius: 10px; cursor: pointer;
+    }
+    .wx-row:hover, .wx-row.is-active { background: var(--bg-tint); }
+    .wx-char { font-family: var(--font-serif); font-size: 16.5px; font-weight: 600; display: flex; align-items: center; gap: 6px; }
+    .wx-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+    .wx-bar-track { height: 7px; border-radius: 999px; background: var(--track-bg); overflow: hidden; }
+    .wx-bar-fill { height: 100%; border-radius: 999px; }
+    .wx-pct { text-align: right; font-size: 12.5px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--text-1); }
+    .wx-state { text-align: right; font-size: 11px; font-weight: 500; color: var(--text-3); white-space: nowrap; }
+    .wx-state.is-warn { color: var(--warn); } .wx-state.is-good { color: var(--accent); }
+
+    /* 通扫八运用忌闲神铁序条 */
+    .yongji-box {
+      margin-top: 14px; padding: 13px 14px; border-radius: 12px;
+      background: var(--bg-surface); border: 1px solid var(--border-hair);
+    }
+    .yongji-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 9px;
+    }
+    .yongji-cell {
+      padding: 8px 8px; border-radius: 9px; background: var(--bg-tint); text-align: center;
+    }
+    .yongji-cell.is-yong { background: var(--accent-soft); }
+    .yongji-cell.is-ji { background: var(--warn-soft); }
+    .yongji-role { font-size: 10.5px; color: var(--text-3); margin-bottom: 3px; }
+    .yongji-cell.is-yong .yongji-role { color: var(--accent); font-weight: 600; }
+    .yongji-cell.is-ji .yongji-role { color: var(--warn); font-weight: 600; }
+    .yongji-val { font-family: var(--font-serif); font-size: 14.5px; font-weight: 600; color: var(--text-1); }
+    .yongji-note { font-size: 12px; line-height: 1.65; color: var(--text-2); }
+    .yongji-note strong { color: var(--text-1); font-weight: 600; }
+
+    /* 原局病灶 vs 暗藏好机关（阴阳同见双卡） */
+    .yinyang-grid {
+      display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 16px;
+    }
+    .phone-stage.is-wide .yinyang-grid { grid-template-columns: 1fr 1fr; }
+    .yy-card {
+      padding: 14px 15px; border-radius: 12px; background: var(--bg-surface);
+      border: 1px solid var(--border-hair);
+    }
+    .yy-card.is-flaw { border-top: 2.5px solid var(--warn); }
+    .yy-card.is-engine { border-top: 2.5px solid var(--accent); }
+    .yy-head {
+      font-family: var(--font-serif); font-size: 13.5px; font-weight: 600;
+      margin-bottom: 9px; display: flex; align-items: center; justify-content: space-between;
+    }
+    .yy-card.is-flaw .yy-head { color: var(--warn); }
+    .yy-card.is-engine .yy-head { color: var(--accent); }
+    .yy-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .yy-list li {
+      font-size: 13px; line-height: 1.72; color: var(--text-2);
+      padding-left: 11px; position: relative;
+    }
+    .yy-list li::before {
+      content: ""; position: absolute; left: 0; top: 9px; width: 4px; height: 4px; border-radius: 50%;
+    }
+    .yy-card.is-flaw .yy-list li::before { background: var(--warn); }
+    .yy-card.is-engine .yy-list li::before { background: var(--accent); }
+    .yy-list strong { color: var(--text-1); font-weight: 600; }
+
+    /* =====================================================================
+       卷首极简分隔 + 吸顶 7 段快跳导览轨
+    ===================================================================== */
+    .editorial-prelude {
+      margin: 30px 20px 0; padding: 22px 0 14px; text-align: center;
+      position: relative; border-top: 1px solid var(--border-hair);
+    }
+    .prelude-emblem {
+      position: absolute; top: -11px; left: 50%; transform: translateX(-50%);
+      background: var(--bg-page); padding: 0 12px; display: inline-flex;
+    }
+    .prelude-kicker {
+      font-family: var(--font-serif); font-size: 13px; font-weight: 600;
+      letter-spacing: 0.34em; padding-left: 0.34em; color: var(--text-2);
+    }
+
+    .chapter-rail {
+      position: sticky; top: 48px; z-index: 18;
+      background: color-mix(in srgb, var(--bg-page) 94%, transparent);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border-hair); border-bottom: 1px solid var(--border-hair);
+      margin-bottom: 24px; padding: 7px 14px;
+      display: flex; align-items: center; gap: 4px;
+      overflow-x: auto; scrollbar-width: none;
+    }
+    .chapter-rail::-webkit-scrollbar { display: none; }
+    .chapter-rail button {
+      border: none; background: transparent; color: var(--text-3);
+      font-size: 11.5px; padding: 5px 8px; border-radius: 999px; cursor: pointer;
+      white-space: nowrap; flex-shrink: 0; display: inline-flex; align-items: center; gap: 3px;
+    }
+    .chapter-rail button span { font-family: var(--font-serif); font-size: 10px; opacity: 0.7; }
+    .chapter-rail button.is-current { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+    .chapter-rail .rail-top-btn {
+      margin-left: auto; font-size: 11px; color: var(--text-3);
+      border-left: 1px solid var(--border-hair); border-radius: 0; padding: 4px 2px 4px 9px;
+    }
+
+    /* =====================================================================
+       三卷原汁正文 + 四维特化交互器
+    ===================================================================== */
+    .prose-article { padding: 0 22px 24px; }
+    .prose-chapter { margin-bottom: 42px; scroll-margin-top: 104px; }
+    .prose-chapter:last-child { margin-bottom: 16px; }
+    .prose-chapter + .prose-chapter {
+      padding-top: 32px; border-top: 1px dashed var(--border-hair);
+    }
+    .chapter-head { margin-bottom: 16px; }
+    .chapter-vol {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--font-serif); font-size: 11.5px; letter-spacing: 0.16em; color: var(--accent);
+      margin-bottom: 5px;
+    }
+    .chapter-vol::after { content: ""; width: 18px; height: 1px; background: color-mix(in srgb, var(--accent) 45%, transparent); display: inline-block; }
+    .prose-h2 {
+      font-family: var(--font-serif); font-size: 20px; font-weight: 600;
+      letter-spacing: 0.03em; color: var(--text-1); line-height: 1.42;
+    }
+    .prose-h3 {
+      font-family: var(--font-serif); font-size: 16px; font-weight: 600;
+      color: var(--text-1); margin: 22px 0 9px; display: flex; align-items: center; gap: 8px;
+    }
+    .prose-h3::before {
+      content: ""; width: 3px; height: 14px; border-radius: 2px; background: var(--accent); display: inline-block; flex-shrink: 0;
+    }
+    .prose-h3.is-warn::before { background: var(--warn); }
+
+    .prose-p {
+      font-size: var(--prose-size); line-height: 1.96; color: var(--text-2);
+      margin-bottom: 14px; text-align: justify;
+    }
+    .prose-p strong { color: var(--text-1); font-weight: 600; }
+    .prose-p mark {
+      background: linear-gradient(transparent 62%, var(--mark-bg) 62%);
+      color: var(--text-1); font-weight: 600; padding: 0 2px;
+    }
+    .prose-quote {
+      margin: 16px 0 18px; padding: 12px 15px; border-left: 2.5px solid var(--accent);
+      background: var(--bg-tint); border-radius: 0 10px 10px 0;
+      font-size: calc(var(--prose-size) - 0.5px); line-height: 1.84; color: var(--text-1); font-weight: 500;
+    }
+    .prose-quote.is-warn { border-left-color: var(--warn); background: var(--warn-soft); }
+
+    /* 通用工具行：分段切换 + 展开全部（照顾爱通读的内行） */
+    .seg-bar-wrap {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      margin-bottom: 14px;
+    }
+    .seg-tabs {
+      display: inline-flex; flex-wrap: nowrap; gap: 3px;
+      background: var(--bg-tint); padding: 3px; border-radius: 10px;
+      overflow-x: auto; scrollbar-width: none; flex: 1;
+    }
+    .seg-tabs::-webkit-scrollbar { display: none; }
+    .seg-tabs button {
+      border: none; background: transparent; color: var(--text-3);
+      font-size: 12px; padding: 6px 9px; border-radius: 7.5px; cursor: pointer;
+      white-space: nowrap; flex: 1; text-align: center;
+    }
+    .seg-tabs button.is-active {
+      background: var(--bg-surface); color: var(--text-1); font-weight: 600;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.07);
+    }
+    .expand-all-btn {
+      border: 1px solid var(--border-mid); background: var(--bg-surface); color: var(--text-2);
+      font-size: 11px; padding: 5.5px 9px; border-radius: 8px; cursor: pointer; white-space: nowrap; flex-shrink: 0;
+    }
+    .expand-all-btn.is-active { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+
+    /* 四维思维习惯清表 */
+    .mind-grid {
+      display: flex; flex-direction: column; gap: 9px; margin: 12px 0 16px;
+    }
+    .mind-row {
+      padding: 11px 13px; border-radius: 10px; background: var(--bg-surface);
+      border: 1px solid var(--border-hair); font-size: 13.5px; line-height: 1.74; color: var(--text-2);
+    }
+    .mind-row b {
+      display: inline-block; font-size: 12px; color: var(--accent); margin-right: 6px;
+      font-family: var(--font-serif); letter-spacing: 0.06em;
+    }
+
+    /* 双态对比卡（顺态 vs 内耗态） */
+    .dual-state { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 10px 0 14px; }
+    .phone-stage.is-wide .dual-state { grid-template-columns: 1fr 1fr; }
+    .state-card {
+      padding: 13px 14px; border-radius: 11px; font-size: 13.5px; line-height: 1.76; color: var(--text-2);
+    }
+    .state-card.is-high { background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent); }
+    .state-card.is-low { background: var(--warn-soft); border: 1px solid color-mix(in srgb, var(--warn) 22%, transparent); }
+    .state-card strong { display: block; font-size: 13px; margin-bottom: 4px; }
+    .state-card.is-high strong { color: var(--accent); }
+    .state-card.is-low strong { color: var(--warn); }
+
+    /* 四笔账单卡 */
+    .ledger-block {
+      padding: 15px 16px; border-radius: 13px; background: var(--bg-surface);
+      border: 1px solid var(--border-hair); margin-bottom: 12px;
+    }
+    .ledger-block-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border-hair);
+    }
+    .ledger-block-title { font-family: var(--font-serif); font-size: 16px; font-weight: 600; color: var(--text-1); }
+    .sub-kv { margin-bottom: 11px; }
+    .sub-kv:last-child { margin-bottom: 0; }
+    .sub-kv-k {
+      font-size: 12px; font-weight: 600; color: var(--text-1); margin-bottom: 3px;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .sub-kv-k.is-warn { color: var(--warn); }
+    .sub-kv-v { font-size: 13.8px; line-height: 1.82; color: var(--text-2); text-align: justify; }
+
+    /* 当前大运前后五年分界卡 */
+    .half-luck-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 12px 0 18px; }
+    .phone-stage.is-wide .half-luck-grid { grid-template-columns: 1fr 1fr; }
+    .half-card {
+      padding: 13px 14px; border-radius: 11px; background: var(--bg-surface);
+      border: 1px solid var(--border-hair);
+    }
+    .half-tag { font-size: 11px; font-weight: 600; color: var(--accent); letter-spacing: 0.08em; margin-bottom: 4px; }
+    .half-title { font-family: var(--font-serif); font-size: 15px; font-weight: 600; color: var(--text-1); margin-bottom: 6px; }
+    .half-body { font-size: 13.2px; line-height: 1.76; color: var(--text-2); }
+
+    /* =====================================================================
+       特化核武器：十二流月交节精确晴雨表（4×3 方阵）
+    ===================================================================== */
+    .year-formula-bar {
+      padding: 10px 13px; border-radius: 10px; background: var(--bg-tint);
+      font-size: 12.5px; line-height: 1.65; color: var(--text-2); margin-bottom: 14px;
+    }
+    .year-formula-bar strong { color: var(--text-1); }
+
+    .cal-legend {
+      display: flex; flex-wrap: wrap; gap: 10px; font-size: 11px; color: var(--text-3);
+      margin-bottom: 10px; align-items: center;
+    }
+    .cal-legend span { display: inline-flex; align-items: center; gap: 4px; }
+    .leg-dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+
+    .month-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px;
+      margin-bottom: 12px;
+    }
+    .phone-stage.is-wide .month-grid { grid-template-columns: repeat(6, 1fr); }
+    .m-tile {
+      position: relative; padding: 9px 4px 8px; border-radius: 10px;
+      border: 1px solid var(--border-hair); background: var(--bg-surface);
+      text-align: center; cursor: pointer; display: flex; flex-direction: column;
+      align-items: center; gap: 2px; transition: transform 0.14s ease, border-color 0.14s ease;
+    }
+    .m-tile:active { transform: scale(0.96); }
+    .m-tile.lvl-safe { background: color-mix(in srgb, var(--accent-soft) 55%, var(--bg-surface)); border-color: color-mix(in srgb, var(--accent) 28%, transparent); }
+    .m-tile.lvl-danger { background: color-mix(in srgb, var(--warn-soft) 68%, var(--bg-surface)); border-color: color-mix(in srgb, var(--warn) 34%, transparent); }
+    .m-tile.lvl-warn { background: color-mix(in srgb, var(--amber-soft) 50%, var(--bg-surface)); border-color: color-mix(in srgb, var(--amber) 28%, transparent); }
+    .m-tile.is-selected {
+      box-shadow: 0 0 0 1.8px var(--text-1);
+      border-color: var(--text-1);
+    }
+    .m-num { font-size: 10.5px; color: var(--text-3); }
+    .m-gz { font-family: var(--font-serif); font-size: 15.5px; font-weight: 600; color: var(--text-1); line-height: 1.25; }
+    .m-flag { font-size: 9.5px; font-weight: 600; white-space: nowrap; }
+    .m-tile.lvl-safe .m-flag { color: var(--accent); }
+    .m-tile.lvl-danger .m-flag { color: var(--warn); }
+    .m-tile.lvl-warn .m-flag { color: var(--amber); }
+    .m-wind {
+      position: absolute; top: 3px; right: 4px; font-size: 8.5px; color: var(--amber);
+      font-weight: 600;
+    }
+
+    .month-detail-box {
+      padding: 13px 15px; border-radius: 12px; background: var(--bg-surface);
+      border: 1px solid var(--border-mid); margin-bottom: 16px;
+    }
+    .md-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+    .md-title { font-family: var(--font-serif); font-size: 15px; font-weight: 600; color: var(--text-1); }
+    .md-dates { font-size: 11px; color: var(--text-3); margin-bottom: 6px; }
+    .md-formula { font-size: 12.5px; color: var(--text-2); margin-bottom: 6px; line-height: 1.6; }
+    .md-action { font-size: 13px; color: var(--text-1); line-height: 1.72; padding-top: 7px; border-top: 1px dashed var(--border-hair); }
+
+    /* =====================================================================
+       一生八步大运横向轴 + 终身开关地支
+    ===================================================================== */
+    .dayun-strip {
+      display: flex; gap: 7px; overflow-x: auto; padding-bottom: 6px;
+      margin-bottom: 12px; scrollbar-width: none;
+    }
+    .dayun-strip::-webkit-scrollbar { display: none; }
+    .dy-pill {
+      flex: 0 0 auto; min-width: 72px; padding: 9px 8px; border-radius: 11px;
+      border: 1px solid var(--border-hair); background: var(--bg-surface);
+      text-align: center; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px;
+    }
+    .dy-pill.is-now { border-color: var(--accent); background: var(--accent-soft); }
+    .dy-pill.is-active { background: var(--text-1); border-color: var(--text-1); color: var(--bg-page); }
+    .dy-age { font-size: 10px; color: var(--text-3); }
+    .dy-pill.is-active .dy-age { color: color-mix(in srgb, var(--bg-page) 70%, transparent); }
+    .dy-gz { font-family: var(--font-serif); font-size: 16px; font-weight: 600; color: var(--text-1); }
+    .dy-pill.is-active .dy-gz { color: var(--bg-page); }
+    .dy-tag { font-size: 9.5px; color: var(--accent); font-weight: 500; }
+    .dy-pill.is-active .dy-tag { color: color-mix(in srgb, var(--bg-page) 86%, transparent); }
+
+    .dayun-card {
+      padding: 14px 15px; border-radius: 12px; background: var(--bg-surface);
+      border: 1px solid var(--border-hair); margin-bottom: 16px;
+    }
+    .dayun-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 7px; }
+    .dayun-card-title { font-family: var(--font-serif); font-size: 14.8px; font-weight: 600; color: var(--text-1); }
+
+    .switch-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
+    .switch-seal {
+      padding: 10px 4px; border-radius: 10px; border: 1px solid var(--border-hair);
+      background: var(--bg-surface); text-align: center; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; gap: 4px;
+    }
+    .switch-seal.is-active { border-color: var(--seal-red); background: var(--warn-soft); }
+    .switch-char {
+      width: 28px; height: 28px; border-radius: 6px;
+      border: 1px solid color-mix(in srgb, var(--seal-red) 45%, transparent);
+      display: inline-flex; align-items: center; justify-content: center;
+      font-family: var(--font-serif); font-size: 16px; font-weight: 600; color: var(--seal-red);
+    }
+    .switch-seal.is-active .switch-char { background: var(--seal-red); color: #FFFFFF; border-color: var(--seal-red); }
+    .switch-tag { font-size: 10.5px; color: var(--text-2); white-space: nowrap; }
+
+    /* =====================================================================
+       身体靶点、3 条硬招与边界收尾铭牌
+    ===================================================================== */
+    .target-list { display: flex; flex-direction: column; gap: 10px; margin: 12px 0 22px; }
+    .target-item {
+      padding: 13px 14px; border-radius: 11px; border-left: 2.5px solid var(--warn);
+      background: var(--bg-surface); border-top: 1px solid var(--border-hair);
+      border-right: 1px solid var(--border-hair); border-bottom: 1px solid var(--border-hair);
+      font-size: 13.5px; line-height: 1.76; color: var(--text-2);
+    }
+    .target-item strong { color: var(--text-1); display: block; margin-bottom: 3px; font-size: 14px; }
+
+    .action-list { display: flex; flex-direction: column; gap: 11px; margin: 12px 0 24px; }
+    .action-item {
+      padding: 13px 14px; border-radius: 11px; background: var(--bg-tint);
+      font-size: 13.8px; line-height: 1.82; color: var(--text-2);
+    }
+    .action-item strong { display: block; color: var(--text-1); font-size: 14.2px; margin-bottom: 4px; }
+
+    .boundary-panel {
+      padding: 15px 16px; border-radius: 12px; background: var(--bg-surface);
+      border: 1px solid var(--border-mid); margin-bottom: 24px;
+    }
+    .bp-title {
+      font-family: var(--font-serif); font-size: 14px; font-weight: 600; color: var(--text-1);
+      margin-bottom: 10px; letter-spacing: 0.08em;
+    }
+    .bp-row {
+      display: flex; align-items: flex-start; gap: 8px; font-size: 12.6px;
+      line-height: 1.72; color: var(--text-2); margin-bottom: 7px;
+    }
+    .bp-row:last-child { margin-bottom: 0; }
+
+    .colophon {
+      padding: 18px 0 56px; border-top: 1px solid var(--border-hair);
+      text-align: center; font-size: 11.5px; color: var(--text-3); line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 精确 S 线裁剪定义（第 1 屏粗麻太极上下拆封） -->
+  <svg width="0" height="0" style="position:absolute;">
+    <defs>
+      <clipPath id="clip-taiji-top" clipPathUnits="objectBoundingBox">
+        <path d="M 0,0 L 1,0 L 1,0.412 C 0.95,0.374 0.88,0.334 0.78,0.318 C 0.68,0.305 0.57,0.318 0.525,0.352 C 0.478,0.392 0.468,0.452 0.498,0.496 C 0.548,0.535 0.574,0.568 0.546,0.614 C 0.514,0.658 0.440,0.678 0.350,0.695 C 0.240,0.692 0.140,0.660 0.065,0.605 C 0.030,0.572 0.012,0.545 0,0.521 Z" />
+      </clipPath>
+      <clipPath id="clip-taiji-bottom" clipPathUnits="objectBoundingBox">
+        <path d="M 0,1 L 1,1 L 1,0.412 C 0.95,0.374 0.88,0.334 0.78,0.318 C 0.68,0.305 0.57,0.318 0.525,0.352 C 0.478,0.392 0.468,0.452 0.498,0.496 C 0.548,0.535 0.574,0.568 0.546,0.614 C 0.514,0.658 0.440,0.678 0.350,0.695 C 0.240,0.692 0.140,0.660 0.065,0.605 C 0.030,0.572 0.012,0.545 0,0.521 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <div class="viewport-host">
+    <div class="phone-stage" id="phoneStage">
+
+      <!-- ===============================================================
+           第 3 屏：内行精排版 · 实盘精批定型阅读页
+      =============================================================== -->
+      <main class="reading-screen" id="readingScreen">
+        <div class="read-progress"><div class="read-progress-fill" id="readProgressFill"></div></div>
+
+        <header class="top-bar">
+          <button class="back-btn" id="replayBtn" type="button">← 亲启</button>
+          <div class="top-controls">
+            <div class="theme-seg" role="tablist" aria-label="纯色主题">
+              <button class="is-active" data-theme="cloud" type="button"><i class="swatch-dot" style="background:#FBFBF9"></i>云宣</button>
+              <button data-theme="apricot" type="button"><i class="swatch-dot" style="background:#F3E7D4"></i>杏仁</button>
+              <button data-theme="celadon" type="button"><i class="swatch-dot" style="background:#E1ECE8"></i>月白</button>
+              <button data-theme="ink" type="button"><i class="swatch-dot" style="background:#1A1A18"></i>松烟</button>
+            </div>
+            <button class="font-btn" id="fontToggleBtn" type="button" title="切换正文字号">字</button>
+          </div>
+        </header>
+
+        <div class="sheet-inner">
+
+          <section class="hammer-card" id="hammerCard"></section>
+
+          <section class="dash-section" id="chartDash"></section>
+
+          <!-- 极简卷首分隔 -->
+          <section class="editorial-prelude" aria-label="命书正文">
+            <div class="prelude-emblem" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9.5" stroke="var(--border-mid)" stroke-width="1" />
+                <path d="M12 2.5 A9.5 9.5 0 0 1 12 21.5 A4.75 4.75 0 0 1 12 12 A4.75 4.75 0 0 0 12 2.5 Z" fill="var(--text-1)" opacity="0.82" />
+                <circle cx="12" cy="7.25" r="1.4" fill="var(--text-1)" opacity="0.82" />
+                <circle cx="12" cy="16.75" r="1.4" fill="var(--bg-page)" />
+              </svg>
+            </div>
+            <div class="prelude-kicker">命 书 正 文</div>
+          </section>
+
+          <!-- 吸顶 7 段快跳导览轨 -->
+          <nav class="chapter-rail" id="chapterRail" aria-label="章节快跳">
+            <button data-target="ch-base" class="is-current" type="button"><span>〇一</span>底盘</button>
+            <button data-target="ch-trait" type="button"><span>〇二</span>性情</button>
+            <button data-target="ch-love" type="button"><span>〇三</span>感情</button>
+            <button data-target="ch-ledger" type="button"><span>〇四</span>四账</button>
+            <button data-target="ch-months" type="button"><span>〇五</span>流月</button>
+            <button data-target="ch-dayun" type="button"><span>〇六</span>大运</button>
+            <button data-target="ch-body" type="button"><span>〇七</span>实招</button>
+            <button data-target="top" class="rail-top-btn" type="button">↑顶</button>
+          </nav>
+
+          <!-- 三卷原汁正文 + 四维特化交互器 -->
+          <article class="prose-article" id="proseRoot"></article>
+
+        </div>
+      </main>
+
+      <!-- ===============================================================
+           第 1 & 2 屏（已验收定稿 · 粗麻太极 + 3D 阻尼锁 + 亲启）
+      =============================================================== -->
+      <div class="ritual-layer" id="ritualLayer">
+        <section class="unlock-screen" aria-label="生辰密码亲启">
+          <div class="unlock-header">
+            <div class="unlock-title-wrap">
+              <div class="unlock-title">八字解密</div>
+              <span class="unlock-seal" aria-hidden="true">启</span>
+            </div>
+            <div class="unlock-subtitle">以生辰为钥 · 亲启命书</div>
+            <div class="cal-switch" id="calSwitch">
+              <button class="is-active" data-cal="solar" type="button">公历</button>
+              <span>/</span>
+              <button data-cal="lunar" type="button">农历</button>
+            </div>
+          </div>
+
+          <div class="wheel-labels">
+            <span>年</span><span>月</span><span>日</span><span id="hourColLabel">时段</span>
+          </div>
+
+          <div class="black-paper-lock" id="blackPaperLock">
+            <div class="lock-fade-top"></div>
+            <div class="lock-fade-bottom"></div>
+            <div class="lock-band">
+              <span class="lock-tick-left"></span>
+              <span class="lock-tick-right"></span>
+            </div>
+            <div class="wheel-col" id="wheelYear"></div>
+            <div class="wheel-col" id="wheelMonth"></div>
+            <div class="wheel-col" id="wheelDay"></div>
+            <div class="wheel-col" id="wheelHour"></div>
+          </div>
+
+          <div class="lock-feedback" id="lockFeedback"></div>
+          <button class="unlock-btn" id="openBookBtn" type="button">亲启</button>
+        </section>
+
+        <div class="taiji-wrap" id="taijiCover" role="button" tabindex="0" aria-label="轻触上下拆开太极启封">
+          <div class="taiji-half-shadow taiji-top-wrap">
+            <img class="taiji-half-img taiji-top-img" src="/r/bazi-v1-assets/cover-taiji.jpg" alt="粗麻太极上片" />
+          </div>
+          <div class="taiji-half-shadow taiji-bottom-wrap">
+            <img class="taiji-half-img taiji-bottom-img" src="/r/bazi-v1-assets/cover-taiji.jpg" alt="泥染黑麻太极下片" />
+          </div>
+          <div class="taiji-intact"></div>
+          <div class="cover-whisper">
+            <span>轻触启封</span>
+            <i></i>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 电脑端精读宽度切换（解锁后显示，手机端自动隐藏） -->
+  <div class="desktop-hint" id="desktopHint" style="display:none;">
+    <button id="wideModeBtn" type="button" title="电脑端切换手机/宽屏精读宽度">💻 宽屏精读</button>
+  </div>
+
+  <script>
+    /* =====================================================================
+       命书数据区（REPORT_DATA）
+    ===================================================================== */
+    const REPORT_DATA = {
+      "unlockHashes": [
+        "5cf2fcd7",
+        "724908c8"
+      ],
+      "initialWheels": {
+        "year": "1998",
+        "month": "06",
+        "day": "15",
+        "hourIdx": 6
+      },
+      "hammer": {
+        "headline": "天干双辛七杀压顶 ＋ 地支双卯伏吟当令 ＋ 年日巳亥遥冲，当下戊子运最忌闷屋引爆双子卯刑",
+        "body": "自己在家设坛独立执业，恰恰把原局最易翻车的“体制管束雷区”绕开了，却把另一颗暗雷关进了屋里：乙木日坐亥水本就忌滞闷，叠加 2023–2032 戊子大运双子卯刑，越宅越易钻牛角尖内耗，同时极易在接触情绪脆弱的异性求助者时因试探暧昧惹出感情是非。"
+      },
+      "pillars": [
+        {
+          "id": "year",
+          "name": "年柱",
+          "shishen": "七杀",
+          "gan": "辛",
+          "ganEl": "metal",
+          "zhi": "巳",
+          "zhiEl": "fire",
+          "zizuo": "沐浴 · 死",
+          "kind": "早年根基",
+          "detail": "年柱辛巳上金下火、坐下巳火伤官为全盘第一用神，且辛与巳中本气丙暗合化水。早年家风偏严肃紧绷，父母虽爱互怼拌嘴却牵绊极深、合而不分；日主乙木亦暗合巳中余气庚金，藏着不怯场、敢接难活的硬劲。",
+          "tags": [
+            {
+              "id": "sihai",
+              "name": "巳亥遥冲",
+              "tone": "warn",
+              "badge": "原局冲克",
+              "desc": "年支巳火伤官隔位遥冲日支亥水正印（单凭亥卯半合绝解不了六冲）。人前稳得住，人后脑中常有冲撞表达欲与守静体面两股声音打架；逢巳、亥岁运直击家宅与感情稳定度。"
+            },
+            {
+              "id": "bingxin",
+              "name": "丙辛暗合",
+              "tone": "key",
+              "badge": "干支暗合",
+              "desc": "年干辛七杀与巳中本气丙伤官暗合化水（合出印星），再叠卯月高直觉与亥水深思，构成天生对位的玄学解惑与仪式表达变现引擎。"
+            }
+          ]
+        },
+        {
+          "id": "month",
+          "name": "月柱",
+          "shishen": "七杀",
+          "gan": "辛",
+          "ganEl": "metal",
+          "zhi": "卯",
+          "zhiEl": "wood",
+          "zizuo": "临官 · 绝",
+          "kind": "外显与心性",
+          "detail": "月干辛金七杀高透，初见给人干净有条理、带专业威严与克制感的印象；月令卯木临官当令，极重审美体面与第六感，骨子里主见极硬、高度专注时最反感被人中途打断。",
+          "tags": [
+            {
+              "id": "maofuyin",
+              "name": "双卯伏吟",
+              "tone": "warn",
+              "badge": "同支伏吟",
+              "desc": "月支、时支双卯比肩并立当令，不服管束、极重独立空间；同时两颗卯木死克时干孤财己土，是绝不能与朋友同道合伙开馆的硬信号。"
+            },
+            {
+              "id": "shayin",
+              "name": "杀印暗护",
+              "tone": "key",
+              "badge": "组合暗线",
+              "desc": "年月双辛七杀得日支亥水正印承接（杀印相生），同时牵制年支巳伤官（伤官配印）。威严扛事之余留有底线与贵人托底，不致蛮干撞墙。"
+            }
+          ]
+        },
+        {
+          "id": "day",
+          "name": "日柱",
+          "shishen": "日主",
+          "gan": "乙",
+          "ganEl": "wood",
+          "zhi": "亥",
+          "zhiEl": "water",
+          "isSelf": true,
+          "zizuo": "死 · 死",
+          "kind": "本命核心",
+          "detail": "乙亥日坐下正印，像冰山一样水面露一成、水底压九成心事，极需高质量独处回血。伴侣底色善良理智、能给福荫托举，但乙亥日对家人与枕边人极易缺长久耐心，难密不透风长住。",
+          "tags": [
+            {
+              "id": "haimao",
+              "name": "亥卯半合",
+              "tone": "key",
+              "badge": "半合木局",
+              "desc": "日支亥水与双卯半合木，逢未年（如 2027 丁未）立刻凑齐亥卯未三合强木局，既是能量放大器，也是比劫夺财、熟人画饼破财的头号开关。"
+            },
+            {
+              "id": "zhengyin",
+              "name": "日坐正印",
+              "tone": "plain",
+              "badge": "本气壬水",
+              "desc": "正印不论运程喜忌，在福荫与伴侣底色上永远主善良理智与逢凶化吉；只是切莫因水为运程忌神就误判身边正印贵人。"
+            }
+          ]
+        },
+        {
+          "id": "hour",
+          "name": "时柱",
+          "shishen": "偏财",
+          "gan": "己",
+          "ganEl": "earth",
+          "zhi": "卯",
+          "zhiEl": "wood",
+          "zizuo": "临官 · 病",
+          "kind": "事业与归宿",
+          "detail": "时干己土偏财为全盘唯一财星（通根巳中戊土），天生吃“非标定价、高客单专业溢价”这碗饭；但直坐卯木比肩头上，活钱难留、宜买房锁仓。（注：本盘暂按卯时正中排盘，若生于西部近 05:00 需附核戊寅时，东部近 07:00 需附核庚辰时。）",
+          "tags": [
+            {
+              "id": "bijianke",
+              "name": "比肩克财",
+              "tone": "warn",
+              "badge": "漏财红线",
+              "desc": "时干孤财己土被月、时双卯比肩夹克，赚得进却留不住活钱，严禁跟同辈合伙分账或高杠杆投机，赚到钱宜优先置业锁仓。"
+            },
+            {
+              "id": "kongwang",
+              "name": "日空申酉",
+              "tone": "plain",
+              "badge": "空亡核查",
+              "desc": "原局四支均未落空；逢申、酉岁运（2028 戊申、2029 己酉、53 岁乙酉、63 岁甲申）入日空亡，名头与账面流水易虚浮，最忌重资产扩张。"
+            }
+          ]
+        }
+      ],
+      "wuxing": [
+        {
+          "key": "wood",
+          "name": "木",
+          "pct": 38,
+          "display": "3字",
+          "state": "过旺",
+          "stateType": "is-warn",
+          "cssVar": "var(--wx-wood)",
+          "text": "月卯、日乙、时卯三字成林兼亥卯半合，底盘强硬扛得住压，但也易生固执、脑中空转及比肩克财、肩颈紧绷。"
+        },
+        {
+          "key": "metal",
+          "name": "金",
+          "pct": 25,
+          "display": "2字",
+          "state": "可用",
+          "stateType": "is-good",
+          "cssVar": "var(--wx-metal)",
+          "text": "年月双辛七杀通根巳中庚金，给足专业威严、细节敏锐度与雕琢力；失控时易转挑剔扎人，53 岁后走西方金运接力。"
+        },
+        {
+          "key": "fire",
+          "name": "火",
+          "pct": 13,
+          "display": "1字",
+          "state": "最缺用",
+          "stateType": "is-good",
+          "cssVar": "var(--wx-fire)",
+          "text": "全盘仅年支孤巳一火，既受亥水遥冲又与辛暗合耗泄。初春旺木最需火泄秀生财，33–52 岁连续二十年透火为人生黄金轴。"
+        },
+        {
+          "key": "earth",
+          "name": "土",
+          "pct": 12,
+          "display": "1字",
+          "state": "受克",
+          "stateType": "is-warn",
+          "cssVar": "var(--wx-earth)",
+          "text": "仅时干孤己偏财（通根巳戊），被三字旺木直克成「木多土崩」：财帛上防活钱留不住，身体上紧盯肝郁犯脾与肠胃敏感。"
+        },
+        {
+          "key": "water",
+          "name": "水",
+          "pct": 12,
+          "display": "1字",
+          "state": "忌滞",
+          "stateType": "is-warn",
+          "cssVar": "var(--wx-water)",
+          "text": "仅日支亥水正印，既被旺木疯狂吸泄成「木多水缩」（肾泌尿与续航），运程再遇旺水宅家不动则极易内郁烂根。"
+        }
+      ],
+      "yongji": {
+        "yong": "火（首）· 金（次）",
+        "xian": "土（财星居末）",
+        "ji": "水（首）· 木（次）",
+        "note": "初春木旺三字成林且双辛已透，<strong>第一用神首推火（泄秀生财、借光曝光）</strong>，<strong>第二用神为金（修剪成材）</strong>，土归闲神末位，最忌水泛内郁与木盛夺财。运程、职业、方位与六亲四账必须彻底分开算，绝不拿运程忌水否定日支正印福荫。"
+      },
+      "flaws": [
+        "<strong>双七杀叠巳火伤官的傲气与挑刺雷区</strong>：修为撑起是犀利专家，定力松动时极易自以为是、眼里容不下人，讲话像小刀专门挑细节扎人，易因口舌招反感。",
+        "<strong>双卯比肩夹克时干孤财己土</strong>：靠手艺能收高客单，却极难留住大额活钱——重面子怕欠人情花销大，更暗藏同业抢客、合伙分利与感情破费风险。",
+        "<strong>双卯伏吟叠乙亥日的自我与沟通盲区</strong>：惯于只从己方看事、护短好辩，且常用话术留余地不正面表态；替人解惑显圆融，带进亲密关系或利益冲突则极难缠。"
+      ],
+      "engines": [
+        "<strong>杀印相生 ＋ 伤官配印双线暗护</strong>：日支亥正印以一承双杀并制伤官，正印跨喜忌主福荫——懂得踩在分寸线上打太极，危急处总有长辈、贵人或无形福荫托底。",
+        "<strong>年柱辛巳暗合水 ＋ 卯亥灵性直觉引擎</strong>：辛金细腻剖析、丙火表达感染、卯月极高直觉与审美仪式感、亥水老灵魂深思——与设坛科仪解惑严丝合缝，是最对位的变现通道。",
+        "<strong>纯比肩无明劫财 ＋ 中年二十年火运后劲</strong>：木旺却无明甲寅劫财，底色讲义气、重承诺、不搞阴暗掠夺；33 岁丁亥、43 岁丙戌连走二十年火透干，越往后越有声势。"
+      ],
+      "vol1Base": {
+        "lead": "底盘是扎扎实实的<strong>「真得月令身强」</strong>——抗压上限和独自立门户的底气绝对够用，但真实续航绝非持久耐操的老黄牛，而是典型的<mark>外强内耗、爆发力强、遇冷或受挫极易脑中空转</mark>的春木格局。",
+        "paragraphs": [
+          "<strong>为什么底盘硬、敢独自设坛？</strong>乙木生在卯月临官建禄，时支再见卯木伏吟，日支亥水正印贴身生扶兼亥卯半合木，全盘木气占三字；加上乙木暗合年支巳中余气庚金，骨子里藏着不怯场、敢接棘手硬活的狠劲，完全扛得住年月双辛七杀的雕琢，绝非一被克就退缩的软木。",
+          "<strong>外强内耗从哪三处漏电？</strong>第一耗在<strong>木多火弱</strong>，孤巳火受冲又被暗合耗泄，木密难顺泄，脑子极易反复推演兜圈反拖慢落地；第二耗在<strong>木多土崩与春花柔木底色</strong>，高压熬夜后肝胆脾胃与肩颈很快报警，心理抗挫韧性也不如寅木大树，遇冷易突然泄气；第三耗在<strong>年日巳亥遥冲</strong>（单半合绝解不了六冲），想冲撞表现的伤官与想守静体面的正印常在脑中左右互搏。"
+        ],
+        "quote": "这张盘的活法分水岭极清楚：单干设坛已经帮他避开了职场最大的雷，接下来真正的功课只有一件事——把“宅在屋里水木空转”破成“线上借火曝光 ＋ 线下主动出外跑动”。"
+      },
+      "traits": [
+        {
+          "id": "outer",
+          "label": "第一眼外显",
+          "title": "第一层 · 外人第一眼（月干辛杀 ＋ 卯月体面）",
+          "body": "<p class=\"prose-p\">月干透出<strong>辛金七杀</strong>，叠<strong>卯月</strong>的爱美洁癖与仪式感，再裹上<strong>乙木</strong>善察言观色、不喜明取的柔性外壳，外人初见往往觉得他<strong>干净、说话有条理、带点神秘感与专业威严，态度却又挺客气随和</strong>，很有“老灵魂师傅”的气场。</p>"
+        },
+        {
+          "id": "inner",
+          "label": "熟后尖刺与思维",
+          "title": "第二层 · 熟了两三周后露出的真面目（双卯伏吟 ＋ 乙亥日）",
+          "body": "\n        <p class=\"prose-p\"><strong>“两三周切换期”一过，带刺与极轴全面显影</strong>：卯月木旺比肩多，配合顺从往往只撑两三周。熟络后会发现他极有主见、非常“轴”——嘴上答应“好、我改”极快，转头照旧按自己那套干；一旦出现竞争或踩到专业与面子底线，立刻露出玫瑰刺。</p>\n        <div class=\"mind-grid\">\n          <div class=\"mind-row\"><b>专注偏好</b>卯月藏干专一，高度投入做科仪、画符或琢磨事情时，习惯一口气做完，<strong>极度反感中途被人打断</strong>，一打断立刻起烦。</div>\n          <div class=\"mind-row\"><b>独处节奏</b>日支亥水像冰山，露在水面的只有一成，九成心事全压在深水底下，必须靠高质量独处空间才能把电量补回来。</div>\n          <div class=\"mind-row\"><b>情绪防线</b>平时极度理智、看透不说透；一旦觉得被误解轻视或尊严受踩、理智线崩断，便坠入亥水深沉执拗模式——不直接大吼发飙，而是套着理智外壳冷刺死辩到对方无话可说。</div>\n          <div class=\"mind-row\"><b>行动短板</b>直觉极准、眼光挑剔，但护短好辩不爱低头；行动力高度依赖明确目标、案子倒逼或外界捧场，没目标或受挫时极易犯懒拖延躲起来（卯月极要体面，难坦然消化失败）。</div>\n        </div>"
+        },
+        {
+          "id": "dual",
+          "label": "顺态 vs 内耗态",
+          "title": "第三层 · 顺境与卡住时的判若两人",
+          "body": "\n        <div class=\"dual-state\">\n          <div class=\"state-card is-high\">\n            <strong>顺态 · 有火泄秀、有金立规、常出门跑动</strong>\n            案源不断、常跨城跑法事堪舆或持续做线上内容输出时，整个人神采飞扬、直觉神准、手腕圆融，既能用巧劲替人解棘手难题，又能体面拿高溢价。\n          </div>\n          <div class=\"state-card is-low\">\n            <strong>内耗态 · 宅死在屋叠戊子运双子卯刑</strong>\n            案源冷清或感情受挫时，整个人被关进“亥卯半合 ＋ 子卯刑”的死水潭——脑子疯狂空转、睡眠转浅、看什么都不顺眼、对家人极没耐心，一边嫌自己不完美，一边又提不起劲破局。\n          </div>\n        </div>"
+        }
+      ],
+      "love": {
+        "summary": "25 岁单身且在家设坛，这一块的盘面信号非常直白：<strong>「恋爱前细致体贴，同居后极易变冷缺耐心」</strong>——日支配偶宫坐亥水正印，既受年支巳火遥冲，又叠乙亥日柱天生喜静怕烦的底色。",
+        "blocks": [
+          {
+            "k": "骨子里真正想要的人",
+            "warn": false,
+            "v": "绝非轰轰烈烈、天天折腾的激情伴侣，内心深处真正舒服的是<strong>安静、情绪稳定、有内涵、干净有审美、不聒噪也不施压</strong>的静水深流型女生（卯月看重干净与气质，这一关不过，连敷衍都懒得演）。"
+          },
+          {
+            "k": "现实偏偏易招惹两类人",
+            "warn": true,
+            "v": "设坛自带神秘感与倾听光环，叠加原局巳火伤官、双辛七杀与当前戊子运子卯刑，极易吸来两类对象：一是<strong>处于感情/情绪危机中、依赖心重、甚至自带复杂情感纠葛的女求助者</strong>（崇拜衍生暧昧，“吃窝边草”风险极高）；二是<strong>性格同样刚烈、有主见、爱掌控或嘴硬心直的女生</strong>（同频相吸，在一起相爱相杀、天天互怼）。"
+          },
+          {
+            "k": "同居耐性与距离铁律",
+            "warn": false,
+            "v": "乙亥日柱叠年日巳亥冲（且自坐死地，近则相耗），天生<strong>“宜留物理距离、忌密不透风捆绑”</strong>。追求期能极度细致懂气氛，一旦稳固后天天困在同一屋檐下，亥水独处刚需与卯木挑剔洁癖立刻上线，不出半年极易因生活琐事摆脸色、冷处理。"
+          },
+          {
+            "k": "最容易撞墙的两大坑",
+            "warn": true,
+            "v": "一是<strong>试探型暧昧反噬口碑</strong>：乙木习惯留余地试探，叠戊子运双子卯刑极易演变成“对方当真要名分、自己只是试探乘凉”的糊涂账；二是<strong>偏财坐比肩的付出错位</strong>：对外人或求助者大方客气，转头对亲近伴侣却计较对方不够懂事。2026–2027 感情震荡极强，切忌因孤单或对方崇拜草率同居。"
+          }
+        ]
+      },
+      "ledgers": [
+        {
+          "id": "luck",
+          "label": "① 运程账",
+          "title": "大运运程账",
+          "items": [
+            {
+              "k": "总势脉络（干对干、支对支）",
+              "v": "早年庚寅（规矩严、有折腾）、己丑（纯土偏财、玩心重难死读书）；当前 <strong>23–32 岁戊子运</strong>属于“天干求财立业、地支子卯双刑磨心”的边赚边内耗十年。"
+            },
+            {
+              "k": "中壮年二十年火运发力",
+              "v": "<strong>33–42 岁丁亥运</strong>天干食神透出、口碑客单大涨，但地支亥亥自刑叠巳亥冲，内心憋闷且主搬家换坛址，唯外跑可破；<strong>43–52 岁丙戌运</strong>为全盘声势与变现巅峰，双卯戌合火化忌为用、丙辛合水声名大放，但月令被合绊心里常觉琐事缠身，且防伤官嘴快惹是非。"
+            },
+            {
+              "k": "53 岁资产锁定红线",
+              "warn": true,
+              "v": "<strong>53–62 岁乙酉运</strong>天干比肩再透克原局偏财、地支双卯酉冲比肩且酉落日空亡，主圈子大洗牌；<strong>63–72 岁甲申运</strong>落空亡、甲己合财、巳申刑合牵绊年支根基，现实精力易被家庭或身体捆住。核心养老资产务必在 53 岁前彻底锁死。"
+            }
+          ]
+        },
+        {
+          "id": "career",
+          "label": "② 事业赚钱",
+          "title": "设坛执业与赚钱机制",
+          "items": [
+            {
+              "k": "高溢价底层结构",
+              "v": "引擎落在<strong>时干己土偏财 ＋ 年支巳火伤官 ＋ 双辛七杀 ＋ 年柱丙辛暗合</strong>。偏财本质是“非标定价、无固定毛利上限”，法事、堪舆与灵性解惑全凭专业份量与信任度定高价；双七杀撑起接硬活的威严，伤官撑起仪式美感与表达感染力，天生吃<strong>高客单、定制化解决棘手问题</strong>这碗饭。"
+            },
+            {
+              "k": "为什么单干设坛救了他",
+              "v": "木旺三字配双杀伤官，进单位上班必因不服管束走人。而替人科仪解厄、疏通负能量带有“能量劳务化解”属性，反而把当前戊子偏印运的深邃敏感与卯月高直觉导流成了饭碗。"
+            },
+            {
+              "k": "放大营收的升级打法",
+              "v": "闷在家里只等熟客口碑，必然撞上“亥水 ＋ 子卯刑”的内耗天花板。第一用神在火，最对路的是<strong>“借火曝光 ＋ 以动破水”</strong>——把科仪美学与玄学见解做成稳定的短视频、图文或直播输出，同时主动接外地勘舆、跨城法事，用奔波把水木郁气泄出去。"
+            },
+            {
+              "k": "合伙死禁（头号红线）",
+              "warn": true,
+              "v": "<strong>绝不能跟朋友或同道合伙开馆，绝不能重资产养一大群徒弟员工！</strong>时干己土偏财直接坐死在卯木比肩头上、月支再夹一卯，单干低调接单能截断八成是非；一旦合伙铺摊，“比肩克偏财”立刻引爆，轻则利润被分走、重则同业抢客翻脸。忙不过来只找按件结算的临时外部协作，核心客户、收款权与坛主招牌必须死攥手里。"
+            },
+            {
+              "k": "留财死穴与买房实话",
+              "v": "比肩夹克偏财，活钱极难留住（面子消费、升级排场、为异性买单），且<strong>极度不适合自己炒股、炒币或搞高杠杆投机</strong>。反倒是<strong>赚到钱立刻买房置业（或买独立工作室）把流动现金锁进不动产</strong>，才是保住家底的绝招——选房紧盯<strong>高楼层、采光极好、干燥通风</strong>，避开低洼阴湿格局。"
+            }
+          ]
+        },
+        {
+          "id": "dir",
+          "label": "③ 方位账",
+          "title": "发展方位",
+          "items": [
+            {
+              "k": "首选火地：南方",
+              "v": "发展方位须与运程用忌分开衡量，切忌死套“金克木”硬推西方。此盘初春木盛三字、第一用神在<strong>火</strong>，最利业务拓展、外跑接单与长期辐射的方向是<strong>正南与偏南（火地）</strong>，最易激发表达欲、知名度与行动力。"
+            },
+            {
+              "k": "避忌方位：寒湿正北",
+              "warn": true,
+              "v": "尽量少往寒湿<strong>正北方</strong>长期定居发展，否则北方水气叠加原局亥水与戊子大运，人更容易懒散拖延、闷在屋里抑郁烂根。"
+            }
+          ]
+        },
+        {
+          "id": "family",
+          "label": "④ 原生六亲",
+          "title": "原生家庭与六亲实象",
+          "items": [
+            {
+              "k": "原生家庭氛围（年柱辛巳 ＋ 巳亥冲）",
+              "v": "年柱上金下火、巳火伤官反克辛金七杀，叠加年日巳亥遥冲，家里绝非温情温室。15 岁前气氛偏严肃紧绷、管教严或易叛逆挨训，父母间确有<strong>爱拌嘴、互相挑刺</strong>的明显信号；妙在辛巳干支自暗合丙辛水，属于“嘴上互怼谁也不让谁、但牵绊极深合而不分”。命主成年后跟家里天然有疏离感，搬出来单住是必然，长期同住必闹矛盾。"
+            },
+            {
+              "k": "父亲（年干辛金七杀）",
+              "v": "辛金对身强乙木是能雕琢成器的官杀，父亲讲规矩、要面子、有原则或手艺，早年严厉多在替他立规矩；短板在辛金<strong>极其挑剔、专戳细节痛点、固执不认错</strong>，父子易外和心不和，父亲一指点他嘴上敷衍、心里反感。"
+            },
+            {
+              "k": "母亲（年支巳火伤官，兼看日支正印）",
+              "v": "母亲宫落在<strong>年支巳火（全盘第一用神）</strong>，星位上原局唯一正印（日支亥）也主母系福荫——母亲本质<strong>真心疼他、脑子活络、愿意操心托举</strong>；短板出在年支是伤官且巳亥直冲日支，嘴太快、爱碎念、爱插手生活与婚恋。属于“隔点距离亲得不行，同住超三天一碎念立刻炸毛”，经济多孝顺、物理独立分居最舒服。"
+            },
+            {
+              "k": "同辈与未来伴侣",
+              "v": "月干辛七杀主同辈里不乏刚强好胜之人、暗中易比较；双卯纯比肩无明劫财，朋友大多讲义气，唯独不能变成同业直接抢饭碗的合伙对手。未来正妻（日支亥正印）底色善良理智、能托底，但须防年日巳亥冲引发母亲插手/家庭琐事摩擦，以及自身对近人缺耐心、被外部偏财桃花分心。<strong>单盘无法铁断父母绝对寿元</strong>，逢年日引动年份多留意长辈健康即可。"
+            }
+          ]
+        }
+      ],
+      "currentLuck": {
+        "title": "当前「戊子大运」（2023–2032，23–32 虚岁）· 前置磨心十年",
+        "summary": "大运干支十年一体，交运首年（2023）地支刑冲便已引动，前五年先显天干戊土求财念头，后五年地支子水偏印与双子卯刑全面加重。这是<strong>“边赚边内耗、把定力和边界全磨硬”</strong>的前置历练关。",
+        "firstHalf": {
+          "tag": "前五年 · 2023–2027 侧重天干「戊土」正财",
+          "title": "立业求财念头强，靠单干攒口碑客源",
+          "body": "戊土正财叠加时干己土偏财，这五年满脑子想立业赚钱、把盘子做稳、甚至想成家。靠设坛替人科仪化解刚好承接偏印直觉，只要立住合理对价、踏实接单，前五年能赚到钱、攒下稳定熟客。"
+        },
+        "secondHalf": {
+          "tag": "后五年 · 2028–2032 侧重地支「子水」双子卯刑",
+          "title": "水大木腐防憋闷，情欲是非与分润考验加重",
+          "body": "子水偏印直刑月、时双卯，越往 2028 年后越容易闷在家里钻牛角尖、思绪跳跃不听劝、对家人缺耐心或突然冷刺爆发；子卯无礼之刑叠正财，情欲试探与烂桃花考验贯穿始终，同时防面子花销与同辈分润。"
+        }
+      },
+      "years": [
+        {
+          "key": "2026",
+          "label": "2026 丙午",
+          "sub": "今年 · 复盘与岁尾守关",
+          "defaultMonthIdx": 10,
+          "monthHead": "2026 丙午 · 十二流月（当前：12月 庚子）",
+          "safeLegend": "零冲刑害稳月",
+          "formula": "<strong>盘面碰局</strong>：天干<strong>双丙辛合水</strong>（护杀免翻桌，却化掉规矩约束转忌水牵绊），地支<strong>子午冲</strong>（直耗脑力）＋<strong>午亥暗合配偶宫</strong>。今年天干透丙，可作未来 43 岁丙戌大运天干预演。",
+          "high": "<strong>高阶正路机会</strong>丙午纯火为全盘第一用神大爆发！最利借火行渠道打响个人招牌、做线上视频图文曝光、靠专业表达与技术拿高溢价。",
+          "low": "<strong>低频内耗破财</strong>失去七杀约束易生自负松懈或伤官嘴快惹是非；子午冲夜里脑力超频失眠，若宅家不动极易陷入“自己出主意又自己推翻”的剧烈内耗。",
+          "love": "<strong>单身感情直断</strong>：午亥暗合配偶宫叠子午冲、子卯刑，今年桃花绝不少但质感偏暗——极易起不想公开的私下暧昧情缘，食伤旺上头极快，转头又容易因挑剔或想太多骤然冷掉闹掰。",
+          "months": [
+            {
+              "m": "2月",
+              "gz": "庚寅",
+              "dates": "02/04–03/05",
+              "lvl": "warn",
+              "flag": "刑兼害",
+              "wind": false,
+              "formula": "⚠️ 乙庚合金；寅巳相刑兼寅巳害；寅午半合火；寅亥合木。",
+              "action": "开年官来合身、动念与业务机会起势，但刑害交织、防心急嘴快与旧事反复。"
+            },
+            {
+              "m": "3月",
+              "gz": "辛卯",
+              "dates": "03/05–04/05",
+              "lvl": "warn",
+              "flag": "全柱伏吟",
+              "wind": false,
+              "formula": "⚠️ 月柱辛卯全柱伏吟 ＋ 时支卯伏吟；丙辛合水；子卯刑；亥卯半合木。",
+              "action": "情绪紧绷、同业比较心重，专心打磨手艺，少和熟人扯是非。"
+            },
+            {
+              "m": "4月",
+              "gz": "壬辰",
+              "dates": "04/05–05/05",
+              "lvl": "warn",
+              "flag": "双卯辰害",
+              "wind": false,
+              "formula": "⚠️ 子辰半合水；月、时双卯辰相害。",
+              "action": "防琐事磨人与暗中破耗，大额借贷或面子担保一律回绝。"
+            },
+            {
+              "m": "5月",
+              "gz": "癸巳",
+              "dates": "05/05–06/05",
+              "lvl": "warn",
+              "flag": "巳亥冲",
+              "wind": false,
+              "formula": "⚠️ 年支巳伏吟；戊癸合火；直冲日支配偶宫（巳亥冲）。",
+              "action": "心火偏急、易与母亲或亲近之人起口角，外出奔波跑单反而顺气。"
+            },
+            {
+              "m": "6月",
+              "gz": "甲午",
+              "dates": "06/05–07/07",
+              "lvl": "danger",
+              "flag": "🔴控火",
+              "wind": false,
+              "formula": "⚠️ 午午自刑 ＋ 子午冲 ＋ 午亥暗合 ＋ 甲己合土（劫财合财）。",
+              "action": "回顾复盘：全年心神最燥、暗昧桃花与冲动漏财风险最高的窗口之一。"
+            },
+            {
+              "m": "7月",
+              "gz": "乙未",
+              "dates": "07/07–08/07",
+              "lvl": "danger",
+              "flag": "🔴会合杂",
+              "wind": false,
+              "formula": "⚠️ 巳午未三会火局 叠 亥卯未三合木局 ＋ 午未合火 ＋ 子未害。",
+              "action": "回顾复盘：能量极亢、情绪起伏大，最易冲动花钱、犯轴或人际摩擦。"
+            },
+            {
+              "m": "8月",
+              "gz": "丙申",
+              "dates": "08/07–09/07",
+              "lvl": "warn",
+              "flag": "刑合空",
+              "wind": false,
+              "formula": "⚠️ 双丙辛合水；巳申刑合水；申子半合水；申亥害；双卯申暗合（日空）。",
+              "action": "回顾复盘：忌水暗聚、脑力耗神，以走动外出破闷最佳，不宜闷屋死想。"
+            },
+            {
+              "m": "9月",
+              "gz": "丁酉",
+              "dates": "09/07–10/08",
+              "lvl": "warn",
+              "flag": "双卯酉冲",
+              "wind": true,
+              "formula": "⚠️ 双卯酉冲比肩；巳酉半合金（日空）；白露中秋后起 2027 丁未年风。",
+              "action": "回顾复盘：圈子波动或果断清理拖泥带水之事，忌大笔投钱。"
+            },
+            {
+              "m": "10月",
+              "gz": "戊戌",
+              "dates": "10/08–11/07",
+              "lvl": "safe",
+              "flag": "✅零冲刑",
+              "wind": true,
+              "formula": "✅ 全年唯一零冲刑害月！午戌半合火 ＋ 双卯戌合火，全盘合出第一用神火。",
+              "action": "回顾核验：可对照回看这一个月，是不是今年谈业务定单、落定正事最顺稳的一段。"
+            },
+            {
+              "m": "11月",
+              "gz": "己亥",
+              "dates": "11/07–12/07",
+              "lvl": "warn",
+              "flag": "自刑叠冲",
+              "wind": true,
+              "formula": "⚠️ 日支亥伏吟；巳亥冲；亥亥自刑；亥卯半合木；午亥暗合。",
+              "action": "刚过去的这一月易睡眠浅、情绪偏沉且起暗昧波动，适合放慢节奏调息。"
+            },
+            {
+              "m": "12月",
+              "gz": "庚子",
+              "dates": "12/07–01/05",
+              "lvl": "danger",
+              "flag": "🔴本月危",
+              "wind": true,
+              "formula": "⚠️ 【当前本月】大运子水伏吟 ＋ 子午冲 ＋ 双子卯刑 ＋ 乙庚合金。",
+              "action": "眼下重防：脑力超频、睡眠紧绷、易遇规矩繁琐或棘手客户，同时防情欲骚动与对家人起急，稳住作息不冲动拍板。"
+            },
+            {
+              "m": "次年1月",
+              "gz": "辛丑",
+              "dates": "01/05–02/04",
+              "lvl": "danger",
+              "flag": "🔴三会水",
+              "wind": true,
+              "formula": "⚠️ 丙午年腊月收官：亥子丑三会水局 ＋ 丙辛合水 ＋ 丑午害 ＋ 巳丑拱合金。",
+              "action": "立春前水气达冬季峰值，情绪易沉闷犯懒、耗神怕冷；岁尾重在清账休整，绝不签高风险合作。"
+            }
+          ]
+        },
+        {
+          "key": "2027",
+          "label": "2027 丁未",
+          "sub": "明年 · 三合忌木防破财",
+          "defaultMonthIdx": 8,
+          "monthHead": "2027 丁未 · 十二流月（全年无零冲月，10月相对最稳）",
+          "safeLegend": "相对最稳推进月",
+          "formula": "<strong>盘面碰局</strong>：天干<strong>丁火食神</strong>透干（可作 33 岁丁亥大运天干预演）；地支未土凑齐完整<strong>亥卯未三合木局</strong> ＋ <strong>子未害</strong>。<strong>实话提示</strong>：核查全年 12 节气，2027 无绝对零冲刑害月，已按喜忌轻重标出相对最稳推进月（10月 庚戌）。",
+          "high": "<strong>高阶正路机会</strong>丁火食神温润泄秀不被合走，靠好脾气、好口碑与沉淀下来的细水长流服务稳稳吸金；中秋后提前感应 2028 正规大客风向。",
+          "low": "<strong>头号破财暗雷</strong>亥卯未三合极旺忌神比劫木局回头猛克财土！极高概率有朋友、同道或熟人跑来报偏财项目、拉你合伙投资或画大饼分利——听着再诱人，一旦碍面子或贪快砸钱，必酿重破财甚至官非。",
+          "love": "<strong>单身感情直断</strong>：食神叠未土偏财，极易通过朋友聚会、同道介绍认识条件不错的女生且情欲热度高；但比劫夺财叠子未害，既防撑面子大把破费，也防对方另有竞争者或因金钱观冲突谈崩（2026 秋末后埋下的暧昧，若在 2027 夏后入现实磨合极易折戟）。",
+          "months": [
+            {
+              "m": "2月",
+              "gz": "壬寅",
+              "dates": "02/04–03/06",
+              "lvl": "warn",
+              "flag": "劫财合木",
+              "wind": false,
+              "formula": "⚠️ 丁壬合木；寅巳相刑兼寅巳害；寅亥合木。",
+              "action": "开年水木劫财偏旺，管住手别乱花面子钱，先理顺全年内容与客单价。"
+            },
+            {
+              "m": "3月",
+              "gz": "癸卯",
+              "dates": "03/06–04/05",
+              "lvl": "danger",
+              "flag": "🔴炸点",
+              "wind": false,
+              "formula": "⚠️ 双卯伏吟 ＋ 子卯刑 ＋ 亥卯未三合木局齐爆（戊癸合火难挡旺木）。",
+              "action": "上半年头号情绪与桃色是非月：远离暧昧试探，避免在情绪上头时与家人或客户硬顶。"
+            },
+            {
+              "m": "4月",
+              "gz": "甲辰",
+              "dates": "04/05–05/06",
+              "lvl": "warn",
+              "flag": "劫合偏财",
+              "wind": false,
+              "formula": "⚠️ 甲己合土（劫财合财）；子辰半合水；双卯辰害。",
+              "action": "严防借贷周转与熟人分利纠葛，所有收款立住先付后办规则。"
+            },
+            {
+              "m": "5月",
+              "gz": "乙巳",
+              "dates": "05/06–06/06",
+              "lvl": "warn",
+              "flag": "巳亥冲",
+              "wind": false,
+              "formula": "⚠️ 年支巳伏吟；巳亥直冲配偶宫。",
+              "action": "注意居家情绪与长辈碎念摩擦，多接外地或线上单分散注意力。"
+            },
+            {
+              "m": "6月",
+              "gz": "丙午",
+              "dates": "06/06–07/07",
+              "lvl": "danger",
+              "flag": "🔴控火",
+              "wind": false,
+              "formula": "⚠️ 巳午未三会火叠三合木 ＋ 双丙辛合水 ＋ 子午冲 ＋ 午亥暗合。",
+              "action": "水火木三股能量狂飙，严防冲动破财、暗昧桃花风波与熬夜心神过载。"
+            },
+            {
+              "m": "7月",
+              "gz": "丁未",
+              "dates": "07/07–08/08",
+              "lvl": "danger",
+              "flag": "🔴防画饼",
+              "wind": false,
+              "formula": "⚠️ 丁未全柱伏吟流年 ＋ 亥卯未三合木局顶峰 ＋ 子未害。",
+              "action": "全年最要死守钱包的月份！凡熟人同道拉合伙、报高息偏财项目一律直接拒掉。"
+            },
+            {
+              "m": "8月",
+              "gz": "戊申",
+              "dates": "08/08–09/08",
+              "lvl": "warn",
+              "flag": "忌水暗起",
+              "wind": false,
+              "formula": "⚠️ 巳申刑合水；申子半合水；申亥害；双卯申暗合（日空）。",
+              "action": "提前预演 2028 动象，多出门奔波勘舆反而化闷，切忌闷家胡思乱想。"
+            },
+            {
+              "m": "9月",
+              "gz": "己酉",
+              "dates": "09/08–10/08",
+              "lvl": "warn",
+              "flag": "金剪忌木",
+              "wind": true,
+              "formula": "⚠️ 双卯酉冲；巳酉半合金（日空）；白露中秋后起 2028 戊申年风。",
+              "action": "金用神进场修剪旺木，利于果断清理消耗精力的烂合作烂关系，但空亡忌大投入。"
+            },
+            {
+              "m": "10月",
+              "gz": "庚戌",
+              "dates": "10/08–11/07",
+              "lvl": "safe",
+              "flag": "★相对最稳",
+              "wind": true,
+              "formula": "★ 2027 全年用神最得力推进月：乙庚合金（正官主动合身）＋ 双卯戌合火（化忌木为第一用神火）；仅带戌未相刑。",
+              "action": "全年谈高阶大单、推核心项目、或结识靠谱正缘的最佳发力月，只需把合约与账目细节核对清楚即可。"
+            },
+            {
+              "m": "11月",
+              "gz": "辛亥",
+              "dates": "11/07–12/07",
+              "lvl": "warn",
+              "flag": "自刑叠合",
+              "wind": true,
+              "formula": "⚠️ 日支亥伏吟；巳亥冲；亥亥自刑；亥卯未三合木局。",
+              "action": "情绪易沉郁内耗、睡眠转差，坚持运动流汗并减少无效熬夜。"
+            },
+            {
+              "m": "12月",
+              "gz": "壬子",
+              "dates": "12/07–01/06",
+              "lvl": "warn",
+              "flag": "水寒刑卯",
+              "wind": true,
+              "formula": "⚠️ 大运子伏吟；丁壬合木；双子卯刑；子未害。",
+              "action": "防无端发火、说话直冲惹人或感情冷战，给彼此留够物理与情绪缓冲。"
+            },
+            {
+              "m": "次年1月",
+              "gz": "癸丑",
+              "dates": "01/06–02/04",
+              "lvl": "danger",
+              "flag": "🔴三会水",
+              "wind": true,
+              "formula": "⚠️ 2028/01/06–02/04（丁未腊月）：丑未冲刑 ＋ 亥子丑三会水局 ＋ 子丑合土。",
+              "action": "年末资金周转、脾胃消化与睡眠消耗极大，守好现金垫平安跨年。"
+            }
+          ]
+        },
+        {
+          "key": "2028",
+          "label": "2028 戊申",
+          "sub": "后年 · 动中迎贵人",
+          "defaultMonthIdx": 3,
+          "monthHead": "2028 戊申 · 四大关键节点月",
+          "safeLegend": "用神利推进月",
+          "formula": "<strong>盘面碰局</strong>：正式切入戊子运后五年“子水偏印”主事期。主轴压力在<strong>申子半合水 ＋ 巳申合水兼相刑 ＋ 申亥害配偶宫</strong>，辅以<strong>双卯申暗合</strong>及 2028–2029 连续两年<strong>日柱空亡</strong>（财官坐空，名头与账面财防虚浮）。",
+          "high": "<strong>高阶正路机会</strong>双戊正财配申金正官，且双卯申暗合把比肩暗收为正官所用——会有正规大客户、机构或体面人脉找上门；顺驿马动象多往外地奔波勘舆即可顺利变现。",
+          "low": "<strong>低频内耗破财</strong>若继续宅死在家不动，巳申合水叠申子半合水把第一用神巳火化成忌水，瞬间转成憋闷抑郁、白忙或因多管闲事惹是非（巳申刑亦防行车小刮蹭）；财官落空忌重资产扩张。",
+          "love": "<strong>单身感情直断</strong>：双戊正财透干，想找正经结婚对象的念头极强；但申亥害配偶宫叠子卯刑加重与双卯申暗合，极易陷入“明面正经相亲交往、暗地里还留着暧昧试探，一走近又互挑毛病”的拧巴局面，不收敛试探与冷暴力极易把正缘磨黄。",
+          "months": [
+            {
+              "m": "2月",
+              "gz": "甲寅",
+              "dates": "02/04–03/05",
+              "lvl": "warn",
+              "flag": "三刑凑齐",
+              "wind": false,
+              "formula": "⚠️ 流月寅与原局巳、流年申凑齐寅巳申三刑，叠寅亥合木、甲己合土。",
+              "action": "开年防行车安全、口舌官非与熟人财务拉扯，多做少说、凡事留书面记录。"
+            },
+            {
+              "m": "5月",
+              "gz": "丁巳",
+              "dates": "05/05–06/05",
+              "lvl": "warn",
+              "flag": "冲刑并见",
+              "wind": false,
+              "formula": "⚠️ 丁火食神透干助表达，但地支巳亥冲 ＋ 巳申刑合水。",
+              "action": "线上曝光与客源热度上升，同时注意精力透支与情绪起伏，宜跨城走动化冲。"
+            },
+            {
+              "m": "8月",
+              "gz": "庚申",
+              "dates": "08/07–09/07",
+              "lvl": "warn",
+              "flag": "官合兼水",
+              "wind": false,
+              "formula": "⚠️ 乙庚合金（正官合身）叠双申子半合水、申亥害（日空）。",
+              "action": "正规大单与奔波同来，敢往外跑就见财，但严防账面流水虚高后冲动重投。"
+            },
+            {
+              "m": "10月",
+              "gz": "壬戌",
+              "dates": "10/08–11/07",
+              "lvl": "safe",
+              "flag": "★化火利单",
+              "wind": true,
+              "formula": "★ 地支双卯戌合火（将忌木合化为第一用神火），无新增严重冲刑。",
+              "action": "全年最利于收口回款、落定长期大客户或把心仪关系往务实方向推进的窗口。"
+            }
+          ]
+        }
+      ],
+      "dayunList": [
+        {
+          "age": "3–12",
+          "gz": "庚寅",
+          "tag": "立规",
+          "title": "3–12 岁 · 庚寅大运（正官 / 劫财 · 2003–2012）",
+          "body": "乙庚合金叠寅巳刑害、寅亥合木。童年家风偏严、规矩压力大，环境或体质曾有过折腾，早早就练出了独立观察的习性。"
+        },
+        {
+          "age": "13–22",
+          "gz": "己丑",
+          "tag": "偏财",
+          "title": "13–22 岁 · 己丑大运（偏财 / 偏财 · 2013–2022）",
+          "body": "干支纯土双叠透偏财，兼巳丑拱合金。衣食不愁、早早接触来钱门路，但心思散漫玩心偏重，极难一门心思死读书，习惯走非标路线。"
+        },
+        {
+          "age": "23–32",
+          "gz": "戊子",
+          "tag": "当前",
+          "isNow": true,
+          "title": "23–32 岁 · 戊子大运（正财 / 偏印 · 2023–2032）",
+          "body": "人生最重要的前置磨心关。天干戊土求财立业，地支子水双刑二卯：把情绪控制、情欲定力、单干边界与留财漏洞全部逼出来磨硬，熬稳了后面二十年火运才接得住大盘子。"
+        },
+        {
+          "age": "33–42",
+          "gz": "丁亥",
+          "tag": "起势",
+          "title": "33–42 岁 · 丁亥大运（食神 / 正印 · 2033–2042）",
+          "body": "天干丁火食神第一用神透干，专业口碑、客单价与影响力迈上大台阶；但地支亥亥自刑叠巳亥冲，表面风光、私下憋闷且主搬迁或换坛址，越往外跑越旺。"
+        },
+        {
+          "age": "43–52",
+          "gz": "丙戌",
+          "tag": "巅峰",
+          "title": "43–52 岁 · 丙戌大运（伤官 / 正财 · 2043–2052）",
+          "body": "全盘事业声势与变现效率的巅峰十年！天干双丙辛合水声名远播，地支双卯戌合火把忌神比肩直接转化成第一用神火；唯月令被合绊心里常觉琐事缠身，且伤官透干须严防嘴快得罪人或合约是非。"
+        },
+        {
+          "age": "53–62",
+          "gz": "乙酉",
+          "tag": "洗牌",
+          "title": "53–62 岁 · 乙酉大运（比肩 / 七杀 · 空亡 · 2053–2062）",
+          "body": "酉金七杀虽能修木（兼巳酉半合金），但天干乙木比肩再透克原局偏财、地支双卯酉冲比肩且酉落日空亡，主同辈圈子剧烈洗牌与情绪冲动。所有核心资产务必在 53 岁前彻底锁死。"
+        },
+        {
+          "age": "63–72",
+          "gz": "甲申",
+          "tag": "退守",
+          "title": "63–72 岁 · 甲申大运（劫财 / 正官 · 空亡 · 2063–2072）",
+          "body": "落日空亡、甲己合土合走偏财、巳申合水相刑且合绊年支根基。现实环境与精力极易被家庭、长辈或身体事务捆住；高龄防记忆退化与误判，严禁投资或替人作保。"
+        },
+        {
+          "age": "73–82",
+          "gz": "癸未",
+          "tag": "颐养",
+          "title": "73–82 岁 · 癸未大运（偏印 / 偏财 · 2073–2082）",
+          "body": "凑齐亥卯未三合忌木局且合绊月支，水木忌神齐聚。高龄期重在清静颐养、规律作息、行善积福，不再操心世俗胜负。"
+        }
+      ],
+      "switchBranches": [
+        {
+          "ch": "巳",
+          "tag": "引爆巳亥冲",
+          "title": "逢「巳」年 / 农历四月",
+          "desc": "伏吟年支并二次引爆原局巳亥冲，直击日支配偶宫：青壮年防婚恋与母子口舌震荡、情绪急躁；中晚年重点留意心血管、眼目与睡眠。"
+        },
+        {
+          "ch": "亥",
+          "tag": "自刑叠冲",
+          "title": "逢「亥」年 / 农历十月",
+          "desc": "触发最重的亥亥自刑兼再引巳亥冲：极易陷入深层闷局、睡眠变差或动搬迁换坛念头，唯一破法是多出门走动。"
+        },
+        {
+          "ch": "未",
+          "tag": "凑三合木",
+          "title": "逢「未」年 / 农历六月",
+          "desc": "瞬间凑齐亥卯未三合强木局（如 2027 丁未）：忌神比劫能量大爆发，头号防线是拒绝熟人拉投资画大饼与感情破财。"
+        },
+        {
+          "ch": "子",
+          "tag": "双子卯刑",
+          "title": "逢「子」年 / 农历十一月",
+          "desc": "精准触发双子卯无礼之刑：防思绪失节钻牛角尖、讲话直冲惹人、睡眠透支，以及单身期烂桃花与情欲试探风波。"
+        }
+      ],
+      "healthTargets": [
+        {
+          "title": "第一靶点 · 肝胆睡眠、脾胃消化与肩颈僵硬（木多土崩 ＋ 乙卯压土）",
+          "desc": "全盘三字旺木直克时干孤土己偏财，且乙、卯本象主筋骨神经与肩颈。压力大或熬夜画符、做科仪耗神后，先现肝火浅眠多梦，紧接着肝郁犯脾引发胃胀、反酸、肠躁症（一紧就腹痛腹泻），并长期伴随久坐低头导致的肩颈死硬紧绷。"
+        },
+        {
+          "title": "第二靶点 · 肾脏泌尿续航与眼目心神交战（木多水缩 ＋ 巳亥遥冲）",
+          "desc": "日支唯一亥水被三木持续吸泄成「木多水缩」，25 岁青壮期多体现为熬夜后精力断崖、腰酸早白发、肾气偏弱（频尿或情欲耗损）；年日巳亥遥冲则对应眼干酸涩、心神难静。33 岁丁亥运引爆自刑叠冲后，须提前防范心肾不交与血压波动。"
+        }
+      ],
+      "actions": [
+        {
+          "title": "1. 把“在家坐等熟客”改成“线上借火曝光 ＋ 线下主动跑动”",
+          "body": "第一用神在火，最怕被亥水与子卯刑困在屋里自耗。趁 2026 丙午、2027 丁未天干透火，把科仪美学与玄学见解做成稳定的短视频、图文或直播输出把火点亮；同时遇到外地看宅、跨城法事的案子主动往外跑（尤其偏南方城市），用现实奔波彻底泄掉水木郁结。"
+        },
+        {
+          "title": "2. 立死设坛执业的“对价边界、禁合伙、买房锁财”三条铁律",
+          "body": "① 每次咨询与科仪立住合理对价不免费硬扛；遇劝离婚姻、堕胎与超度决断、重疾医疗替代、替高风险事项背书等高因果题材，一律点到为止绝不代人拍板扛责，事毕即清并靠流汗运动与肩颈经络疏通排湿泄堵；② 死守单干绝不与同道合伙开馆，尤其 2027 年遇熟人画大饼拉投资一律婉拒；③ 远离高杠杆投机，攒够体量直接置换高楼层、采光好、干燥通风的自住房或独立工作室锁住利润。"
+        },
+        {
+          "title": "3. 单身先守“戊子运边界关”，谈了也要留足物理空间",
+          "body": "设坛自带倾听与权威滤镜，叠戊子运双子卯刑，严禁与处于情绪低谷或感情危机中的女求助者暧昧试探（更忌冲动越界留下感情与因果烂尾债）。择偶瞄准安静、情绪稳定、生活独立、爱干净的女生；今后确立关系也尽量保留彼此独处喘息的物理空间，比 24 小时密不透风捆绑走得长久得多。"
+        }
+      ],
+      "boundaryNote": "本盘暂按农历二月十九卯时正中排盘，若生于西部近 05:00 或东部近 07:00 可再核真太阳时。八字管得着的是大运起伏节奏（戊子磨心、33–52 岁火运起飞、53 岁前锁资产）、性格底色、禁合伙力学以及 2026–2028 高危窗口；单盘无法铁断长辈具体寿元，具体到“某一单接不接、某场法事定多少价、某套房何时下手”等单次微观抉择属于八字之外，先用商业与现实常识核算，拿不准的另起卦象核参——盘面只报天气，方向盘永远攥在自己手里。"
+    };
+
+    /* =====================================================================
+       极轻物理微声效引擎（3D 滚轮机械微响）
+    ===================================================================== */
+    let audioCtx = null;
+    function getAC() {
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        if (!audioCtx) audioCtx = new AC();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        return audioCtx;
+      } catch (_) { return null; }
+    }
+    function playTickSound(freq = 280, vol = 0.03) {
+      if (navigator.vibrate) { try { navigator.vibrate(4); } catch (_) {} }
+      const ac = getAC(); if (!ac) return;
+      try {
+        const now = ac.currentTime;
+        const osc = ac.createOscillator(), g = ac.createGain(), f = ac.createBiquadFilter();
+        f.type = 'bandpass'; f.frequency.value = freq * 4.2; f.Q.value = 2.4;
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, now);
+        osc.frequency.exponentialRampToValueAtTime(90, now + 0.016);
+        g.gain.setValueAtTime(vol, now);
+        g.gain.exponentialRampToValueAtTime(0.0001, now + 0.02);
+        osc.connect(f); f.connect(g); g.connect(ac.destination);
+        osc.start(now); osc.stop(now + 0.022);
+      } catch (_) {}
+    }
+
+    /* =====================================================================
+       全局 DOM 引用与交互状态
+    ===================================================================== */
+    const phoneStage = document.getElementById('phoneStage');
+    const readingScreen = document.getElementById('readingScreen');
+    const ritualLayer = document.getElementById('ritualLayer');
+    const taijiCover = document.getElementById('taijiCover');
+    const openBookBtn = document.getElementById('openBookBtn');
+    const blackPaperLock = document.getElementById('blackPaperLock');
+    const lockFeedback = document.getElementById('lockFeedback');
+    const desktopHint = document.getElementById('desktopHint');
+    const wideModeBtn = document.getElementById('wideModeBtn');
+
+    let isWideMode = false;
+    let activePillarSel = { type: 'pillar', pillarId: 'day', tagId: null };
+    let activeWxKey = REPORT_DATA.wuxing[0].key;
+    let activeTraitId = REPORT_DATA.traits[0].id;
+    let expandAllTraits = false;
+    let activeLedgerId = REPORT_DATA.ledgers[0].id;
+    let expandAllLedgers = false;
+    let activeYearKey = REPORT_DATA.years[0].key;
+    let activeMonthIdx = REPORT_DATA.years[0].defaultMonthIdx ?? 0;
+    let activeDayunIdx = Math.max(0, REPORT_DATA.dayunList.findIndex(d => d.isNow));
+    let expandAllDayun = false;
+    let activeSwitchIdx = 0;
+
+    /* =====================================================================
+       第 1 & 2 屏：苹果级 3D 圆柱物理阻尼滚轮（原封不动）
+    ===================================================================== */
+    const UNLOCK_HASHES = REPORT_DATA.unlockHashes;
+    const INIT_WHEELS = REPORT_DATA.initialWheels;
+    const YEARS = Array.from({ length: 56 }, (_, i) => String(1960 + i));
+    const MONTHS = Array.from({ length: 12 }, (_, i) => String(i + 1).padStart(2, '0'));
+    const DAYS = Array.from({ length: 31 }, (_, i) => String(i + 1).padStart(2, '0'));
+    const SHICHEN_SLOTS = [
+      { range: '23-01', zhi: '子', full: '子时' }, { range: '01-03', zhi: '丑', full: '丑时' },
+      { range: '03-05', zhi: '寅', full: '寅时' }, { range: '05-07', zhi: '卯', full: '卯时' },
+      { range: '07-09', zhi: '辰', full: '辰时' }, { range: '09-11', zhi: '巳', full: '巳时' },
+      { range: '11-13', zhi: '午', full: '午时' }, { range: '13-15', zhi: '未', full: '未时' },
+      { range: '15-17', zhi: '申', full: '申时' }, { range: '17-19', zhi: '酉', full: '酉时' },
+      { range: '19-21', zhi: '戌', full: '戌时' }, { range: '21-23', zhi: '亥', full: '亥时' }
+    ];
+    let calMode = 'solar';
+    const wheelState = { ...INIT_WHEELS };
+    let tickPulseTimer = null;
+
+    function triggerLockTick(speed = 1) {
+      blackPaperLock.classList.add('is-ticking');
+      clearTimeout(tickPulseTimer);
+      tickPulseTimer = setTimeout(() => blackPaperLock.classList.remove('is-ticking'), 75);
+      playTickSound(Math.min(420, 250 + speed * 8), 0.032);
+    }
+
+    function initWheel(elId, items, onPick, renderLabel) {
+      const el = document.getElementById(elId);
+      const DRUM_RADIUS = 96, ANGLE_STEP = 0.445, PIXELS_PER_SLOT = 42;
+      let curItems = items, nodes = [], pos = 0, vel = 0, phase = 'idle', targetPos = 0, lastDetent = 0, rafId = null, lastTs = 0;
+      let dragging = false, activePointerId = null, dragStartY = 0, dragStartPos = 0, dragMoved = false, samples = [];
+      function maxIdx() { return curItems.length - 1; }
+      function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+      function applyRubber(r) {
+        const hi = maxIdx();
+        if (r < 0) { const o = -r; return -(o / (1 + o * 0.68)); }
+        if (r > hi) { const o = r - hi; return hi + (o / (1 + o * 0.68)); }
+        return r;
+      }
+      function renderDrum(silent = false) {
+        const hi = maxIdx(), detent = Math.round(clamp(pos, 0, hi));
+        if (detent !== lastDetent) {
+          lastDetent = detent; onPick(detent, curItems[detent]);
+          if (!silent) triggerLockTick(Math.abs(vel));
+        }
+        for (let i = 0; i < nodes.length; i++) {
+          const node = nodes[i], d = i - pos;
+          if (Math.abs(d) > 2.85) { node.style.visibility = 'hidden'; node.classList.remove('is-selected'); continue; }
+          node.style.visibility = 'visible';
+          const angle = d * ANGLE_STEP, y = Math.sin(angle) * DRUM_RADIUS, rotDeg = -angle * (180 / Math.PI), absD = Math.abs(d);
+          node.style.transform = `translate3d(0, ${y.toFixed(2)}px, 0) rotateX(${rotDeg.toFixed(2)}deg) scale(${Math.max(0.8, 1 - absD * 0.068).toFixed(3)})`;
+          node.style.opacity = Math.max(0, Math.pow(Math.max(0, 1 - absD / 2.55), 1.55)).toFixed(3);
+          node.classList.toggle('is-selected', absD < 0.42);
+        }
+      }
+      function startLoop() { if (rafId !== null) return; lastTs = performance.now(); rafId = requestAnimationFrame(step); }
+      function stopLoop() { if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null; } phase = 'idle'; vel = 0; }
+      function enterSpring(dest) { targetPos = clamp(Math.round(dest), 0, maxIdx()); phase = 'spring'; startLoop(); }
+      function step(ts) {
+        rafId = null;
+        const dt = Math.min(0.036, Math.max(0.001, (ts - lastTs) / 1000)); lastTs = ts;
+        if (phase === 'coast') {
+          vel *= Math.exp(-3.4 * dt); pos += vel * dt;
+          const hi = maxIdx();
+          if (pos < -0.02 || pos > hi + 0.02) { vel *= 0.32; enterSpring(pos < 0 ? 0 : hi); }
+          else if (Math.abs(vel) < 2.6) enterSpring(pos + vel * 0.085);
+          else startLoop();
+          renderDrum(false);
+        } else if (phase === 'spring') {
+          const omega = 19, x = pos - targetPos;
+          vel += (-omega * omega * x - 2 * omega * vel) * dt; pos += vel * dt;
+          if (Math.abs(pos - targetPos) < 0.0015 && Math.abs(vel) < 0.02) { pos = targetPos; vel = 0; phase = 'idle'; renderDrum(false); }
+          else { renderDrum(false); startLoop(); }
+        }
+      }
+      function build(newItems, keepIdx) {
+        curItems = newItems;
+        el.innerHTML = `<div class="wheel-drum">${curItems.map((v, idx) => `<div class="wheel-item" data-idx="${idx}">${renderLabel ? renderLabel(v) : v}</div>`).join('')}</div>`;
+        nodes = Array.from(el.querySelectorAll('.wheel-item'));
+        if (typeof keepIdx === 'number') { pos = clamp(keepIdx, 0, maxIdx()); lastDetent = Math.round(pos); onPick(lastDetent, curItems[lastDetent]); }
+        renderDrum(true);
+      }
+      el.addEventListener('pointerdown', (e) => {
+        if (e.button && e.button !== 0) return;
+        stopLoop(); dragging = true; activePointerId = e.pointerId; dragStartY = e.clientY; dragStartPos = pos; dragMoved = false;
+        samples = [{ t: performance.now(), p: pos }]; phase = 'drag';
+        try { el.setPointerCapture(e.pointerId); } catch (_) {}
+      });
+      el.addEventListener('pointermove', (e) => {
+        if (!dragging || e.pointerId !== activePointerId) return;
+        const dy = e.clientY - dragStartY; if (Math.abs(dy) > 4) dragMoved = true;
+        pos = applyRubber(dragStartPos - dy / PIXELS_PER_SLOT);
+        const now = performance.now(); samples.push({ t: now, p: pos });
+        while (samples.length > 2 && now - samples[0].t > 95) samples.shift();
+        renderDrum(false);
+      });
+      function endDrag(e) {
+        if (!dragging || (e && e.pointerId !== activePointerId)) return;
+        dragging = false; activePointerId = null;
+        if (!dragMoved && e) {
+          const rect = el.getBoundingClientRect(), relY = e.clientY - (rect.top + rect.height / 2);
+          enterSpring(Math.round(pos) + (Math.abs(relY) < 20 ? 0 : (relY > 0 ? 1 : -1)));
+          return;
+        }
+        const now = performance.now(); while (samples.length > 2 && now - samples[0].t > 95) samples.shift();
+        let rv = 0;
+        if (samples.length >= 2) { const dt = (samples[samples.length - 1].t - samples[0].t) / 1000; if (dt > 0.004) rv = clamp((samples[samples.length - 1].p - samples[0].p) / dt, -34, 34); }
+        vel = rv;
+        if (pos < 0 || pos > maxIdx()) enterSpring(pos < 0 ? 0 : maxIdx());
+        else if (Math.abs(vel) > 1.35) { phase = 'coast'; startLoop(); }
+        else enterSpring(Math.round(pos));
+      }
+      el.addEventListener('pointerup', endDrag); el.addEventListener('pointercancel', endDrag);
+      let wt = null;
+      el.addEventListener('wheel', (e) => {
+        e.preventDefault(); stopLoop(); pos = applyRubber(pos + clamp(e.deltaY / 58, -1.2, 1.2)); renderDrum(false);
+        clearTimeout(wt); wt = setTimeout(() => enterSpring(Math.round(pos)), 85);
+      }, { passive: false });
+      build(items, 0);
+      return {
+        setIndex(idx, smooth = false) { stopLoop(); const s = clamp(idx, 0, maxIdx()); if (smooth) enterSpring(s); else { pos = s; lastDetent = s; onPick(s, curItems[s]); renderDrum(true); } },
+        setValue(val, smooth = false) { this.setIndex(Math.max(0, curItems.indexOf(val)), smooth); },
+        rerender(newItems, keepIdx) { stopLoop(); build(newItems, keepIdx); }
+      };
+    }
+
+    const wYear = initWheel('wheelYear', YEARS, (_i, v) => { wheelState.year = v; });
+    const wMonth = initWheel('wheelMonth', MONTHS, (_i, v) => { wheelState.month = v; });
+    const wDay = initWheel('wheelDay', DAYS, (_i, v) => { wheelState.day = v; });
+    const wHour = initWheel('wheelHour', SHICHEN_SLOTS, (i) => { wheelState.hourIdx = i; },
+      (slot) => calMode === 'solar' ? `${slot.range}<span class="shichen-sub">${slot.zhi}</span>` : slot.full
+    );
+
+    function clearLockFeedback() {
+      lockFeedback.innerHTML = '';
+    }
+    function resetWheels(smooth = false) {
+      wYear.setValue(INIT_WHEELS.year, smooth);
+      wMonth.setValue(INIT_WHEELS.month, smooth);
+      wDay.setValue(INIT_WHEELS.day, smooth);
+      wHour.setIndex(INIT_WHEELS.hourIdx, smooth);
+      clearLockFeedback();
+    }
+    requestAnimationFrame(() => resetWheels(false));
+
+    document.getElementById('calSwitch').addEventListener('click', (e) => {
+      const btn = e.target.closest('button'); if (!btn) return;
+      calMode = btn.dataset.cal;
+      document.querySelectorAll('#calSwitch button').forEach(b => b.classList.remove('is-active'));
+      btn.classList.add('is-active');
+      document.getElementById('hourColLabel').textContent = calMode === 'solar' ? '时段' : '时辰';
+      wHour.rerender(SHICHEN_SLOTS, wheelState.hourIdx);
+      clearLockFeedback();
+    });
+
+    function syncStageWidth() {
+      const onReading = readingScreen.classList.contains('is-visible');
+      phoneStage.classList.toggle('is-wide', isWideMode && onReading);
+      desktopHint.style.display = onReading ? 'flex' : 'none';
+      wideModeBtn.classList.toggle('active-jump', isWideMode);
+      wideModeBtn.textContent = isWideMode ? '📱 切回手机' : '💻 宽屏精读';
+    }
+    function enterReadingScreen() {
+      clearLockFeedback();
+      readingScreen.classList.add('is-visible');
+      readingScreen.scrollTop = 0;
+      ritualLayer.classList.add('is-parted', 'is-dismissed');
+      syncStageWidth();
+    }
+    function returnToRitual(parted) {
+      ritualLayer.classList.remove('is-dismissed');
+      ritualLayer.classList.toggle('is-parted', parted);
+      readingScreen.classList.remove('is-visible');
+      syncStageWidth();
+    }
+
+    taijiCover.addEventListener('click', () => { ritualLayer.classList.add('is-parted'); });
+    taijiCover.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ritualLayer.classList.add('is-parted'); }
+    });
+    function calcKeyHash(y, m, d, h) {
+      const s = `bz:${y}-${m}-${d}#${h}`;
+      let h1 = 0x811c9dc5;
+      for (let i = 0; i < s.length; i++) {
+        h1 ^= s.charCodeAt(i);
+        h1 = Math.imul(h1, 0x01000193);
+      }
+      return (h1 >>> 0).toString(16).padStart(8, '0');
+    }
+    openBookBtn.addEventListener('click', () => {
+      const curHash = calcKeyHash(wheelState.year, wheelState.month, wheelState.day, wheelState.hourIdx);
+      const ok = UNLOCK_HASHES.includes(curHash);
+      if (!ok) {
+        blackPaperLock.classList.remove('is-shake'); void blackPaperLock.offsetWidth; blackPaperLock.classList.add('is-shake');
+        lockFeedback.innerHTML = '<span>生辰未对上 · 请核对公历或农历与时辰后再试</span>';
+        return;
+      }
+      enterReadingScreen();
+    });
+    document.getElementById('replayBtn').addEventListener('click', () => { resetWheels(false); returnToRitual(false); });
+    wideModeBtn.addEventListener('click', () => {
+      isWideMode = !isWideMode;
+      syncStageWidth();
+    });
+
+    /* 主题 & 字号切换 */
+    document.querySelectorAll('.theme-seg button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const t = btn.dataset.theme;
+        phoneStage.classList.remove('theme-apricot', 'theme-celadon', 'theme-ink');
+        if (t !== 'cloud') phoneStage.classList.add('theme-' + t);
+        document.querySelectorAll('.theme-seg button').forEach(b => b.classList.toggle('is-active', b === btn));
+      });
+    });
+    const fontToggleBtn = document.getElementById('fontToggleBtn');
+    fontToggleBtn.addEventListener('click', () => {
+      const big = phoneStage.classList.toggle('font-large');
+      fontToggleBtn.classList.toggle('is-active', big);
+      fontToggleBtn.textContent = big ? '字+' : '字';
+    });
+
+    /* =====================================================================
+       第 3 屏各模块渲染引擎（数据驱动，替换 REPORT_DATA 即秒出新盘）
+    ===================================================================== */
+    function renderHeaderAndHammer() {
+      const h = REPORT_DATA.hammer;
+      document.getElementById('hammerCard').innerHTML = `
+        <div class="hammer-top">
+          <span class="hammer-label">一眼定调</span>
+        </div>
+        <div class="hammer-headline">${h.headline}</div>
+        <div class="hammer-body">${h.body}</div>
+      `;
+    }
+
+    function renderChartDash() {
+      const PILLARS = REPORT_DATA.pillars;
+      const WUXING = REPORT_DATA.wuxing;
+      const curP = PILLARS.find(p => p.id === activePillarSel.pillarId) || PILLARS[2];
+      let drawerHTML = '';
+      if (activePillarSel.type === 'tag') {
+        const t = curP.tags.find(x => x.id === activePillarSel.tagId);
+        drawerHTML = `<div class="info-drawer-head"><span class="info-drawer-title">${t.name} · ${curP.name}（${curP.gan}${curP.zhi}）</span><span class="info-badge ${t.tone === 'warn' ? 'is-warn' : ''}">${t.badge}</span></div><div>${t.desc}</div>`;
+      } else {
+        drawerHTML = `<div class="info-drawer-head"><span class="info-drawer-title">${curP.name} · ${curP.gan}${curP.zhi}（${curP.shishen}）</span><span class="info-badge">${curP.kind}</span></div><div>${curP.detail}</div>`;
+      }
+      const curW = WUXING.find(w => w.key === activeWxKey) || WUXING[0];
+      const maxPct = Math.max(...WUXING.map(w => w.pct), 30);
+
+      document.getElementById('chartDash').innerHTML = `
+        <div class="sec-micro-head">
+          <span class="sec-micro-title">原局四柱</span>
+        </div>
+        <div class="pillars-strip">
+          ${PILLARS.map(p => `
+            <div class="pillar-col ${activePillarSel.type === 'pillar' && activePillarSel.pillarId === p.id ? 'is-pillar-active' : ''}">
+              ${p.isSelf ? '<span class="pillar-self-mark">主</span>' : ''}
+              <button class="pillar-tap-area" data-act="pillar" data-pillar="${p.id}" type="button">
+                <span class="pillar-head">${p.name}</span>
+                <span class="pillar-shishen">${p.shishen}</span>
+                <span class="pillar-gz"><span class="el-${p.ganEl}">${p.gan}</span><span class="el-${p.zhiEl}">${p.zhi}</span></span>
+                <span class="pillar-zizuo">${p.zizuo}</span>
+              </button>
+              <div class="shensha-stack">
+                ${p.tags.map(t => `
+                  <button class="shensha-pill ${t.tone === 'key' ? 'is-key' : (t.tone === 'warn' ? 'is-warn-tag' : '')} ${activePillarSel.type === 'tag' && activePillarSel.tagId === t.id ? 'is-active' : ''}" data-act="tag" data-pillar="${p.id}" data-tag="${t.id}" type="button">${t.name}</button>
+                `).join('')}
+              </div>
+            </div>
+          `).join('')}
+        </div>
+        <div class="info-drawer">${drawerHTML}</div>
+
+        <div class="sec-micro-head" style="margin-top:20px;">
+          <span class="sec-micro-title">五行与用忌</span>
+        </div>
+        <div class="wx-list">
+          ${WUXING.map(w => `
+            <div class="wx-row ${w.key === activeWxKey ? 'is-active' : ''}" data-act="wx" data-key="${w.key}">
+              <span class="wx-char" style="color:${w.cssVar}"><i class="wx-dot" style="background:${w.cssVar}"></i>${w.name}</span>
+              <div class="wx-bar-track"><div class="wx-bar-fill" style="width:${Math.round((w.pct / (maxPct + 4)) * 100)}%;background:${w.cssVar};opacity:${w.key === activeWxKey ? 1 : 0.78}"></div></div>
+              <span class="wx-pct">${w.display || (w.pct + '%')}</span>
+              <span class="wx-state ${w.stateType}">${w.state}</span>
+            </div>
+          `).join('')}
+        </div>
+        <div class="info-drawer"><strong style="color:var(--text-1)">${curW.name}（本气 ${curW.display || (curW.pct + '%')}）· ${curW.state}</strong>：${curW.text}</div>
+
+        <div class="yongji-box">
+          <div class="yongji-grid">
+            <div class="yongji-cell is-yong"><div class="yongji-role">运程用神</div><div class="yongji-val">${REPORT_DATA.yongji.yong}</div></div>
+            <div class="yongji-cell"><div class="yongji-role">闲神</div><div class="yongji-val">${REPORT_DATA.yongji.xian}</div></div>
+            <div class="yongji-cell is-ji"><div class="yongji-role">运程忌神</div><div class="yongji-val">${REPORT_DATA.yongji.ji}</div></div>
+          </div>
+          <div class="yongji-note">${REPORT_DATA.yongji.note}</div>
+        </div>
+
+        <div class="yinyang-grid">
+          <div class="yy-card is-flaw">
+            <div class="yy-head"><span>核心病灶</span></div>
+            <ul class="yy-list">${REPORT_DATA.flaws.map(x => `<li>${x}</li>`).join('')}</ul>
+          </div>
+          <div class="yy-card is-engine">
+            <div class="yy-head"><span>暗藏好机关</span></div>
+            <ul class="yy-list">${REPORT_DATA.engines.map(x => `<li>${x}</li>`).join('')}</ul>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderTraitsBlock() {
+      const el = document.getElementById('traitSlot');
+      if (!el) return;
+      const list = expandAllTraits ? REPORT_DATA.traits : [REPORT_DATA.traits.find(t => t.id === activeTraitId) || REPORT_DATA.traits[0]];
+      el.innerHTML = `
+        <div class="seg-bar-wrap">
+          <div class="seg-tabs">
+            ${REPORT_DATA.traits.map(t => `<button class="${!expandAllTraits && t.id === activeTraitId ? 'is-active' : ''}" data-act="trait" data-id="${t.id}" type="button">${t.label}</button>`).join('')}
+          </div>
+          <button class="expand-all-btn ${expandAllTraits ? 'is-active' : ''}" data-act="trait-all" type="button">${expandAllTraits ? '收起分页' : '展开三层'}</button>
+        </div>
+        ${list.map(t => `
+          <div class="ledger-block">
+            <div class="ledger-block-head"><span class="ledger-block-title">${t.title}</span></div>
+            ${t.body}
+          </div>
+        `).join('')}
+      `;
+    }
+
+    function renderLedgerBlock() {
+      const el = document.getElementById('ledgerSlot');
+      if (!el) return;
+      const list = expandAllLedgers ? REPORT_DATA.ledgers : [REPORT_DATA.ledgers.find(l => l.id === activeLedgerId) || REPORT_DATA.ledgers[0]];
+      el.innerHTML = `
+        <div class="seg-bar-wrap">
+          <div class="seg-tabs">
+            ${REPORT_DATA.ledgers.map(l => `<button class="${!expandAllLedgers && l.id === activeLedgerId ? 'is-active' : ''}" data-act="ledger" data-id="${l.id}" type="button">${l.label}</button>`).join('')}
+          </div>
+          <button class="expand-all-btn ${expandAllLedgers ? 'is-active' : ''}" data-act="ledger-all" type="button">${expandAllLedgers ? '收起分页' : '全展四账'}</button>
+        </div>
+        ${list.map(l => `
+          <div class="ledger-block">
+            <div class="ledger-block-head">
+              <span class="ledger-block-title">${l.title}</span>
+            </div>
+            ${l.items.map(it => `
+              <div class="sub-kv">
+                <div class="sub-kv-k ${it.warn ? 'is-warn' : ''}">${it.k}</div>
+                <div class="sub-kv-v">${it.v}</div>
+              </div>
+            `).join('')}
+          </div>
+        `).join('')}
+      `;
+    }
+
+    function renderYearsAndMonths() {
+      const el = document.getElementById('yearSlot');
+      if (!el) return;
+      const yr = REPORT_DATA.years.find(y => y.key === activeYearKey) || REPORT_DATA.years[0];
+      if (activeMonthIdx >= yr.months.length) activeMonthIdx = 0;
+      const m = yr.months[activeMonthIdx];
+
+      el.innerHTML = `
+        <div class="seg-bar-wrap">
+          <div class="seg-tabs">
+            ${REPORT_DATA.years.map(y => `<button class="${y.key === activeYearKey ? 'is-active' : ''}" data-act="year" data-key="${y.key}" type="button">${y.label}</button>`).join('')}
+          </div>
+        </div>
+        <div class="year-formula-bar">${yr.formula}</div>
+
+        <div class="sec-micro-head">
+          <span class="sec-micro-title">${yr.monthHead || (yr.label + ' · 十二流月')}</span>
+        </div>
+        <div class="cal-legend">
+          <span><i class="leg-dot" style="background:var(--accent)"></i>${yr.safeLegend || '零冲刑害稳月'}</span>
+          <span><i class="leg-dot" style="background:var(--amber)"></i>有冲刑害/起风</span>
+          <span><i class="leg-dot" style="background:var(--warn)"></i>控火极危月</span>
+        </div>
+        <div class="month-grid">
+          ${yr.months.map((mt, idx) => `
+            <button class="m-tile lvl-${mt.lvl} ${idx === activeMonthIdx ? 'is-selected' : ''}" data-act="month" data-idx="${idx}" type="button">
+              ${mt.wind ? '<span class="m-wind">风</span>' : ''}
+              <span class="m-num">${mt.m}</span>
+              <span class="m-gz">${mt.gz}</span>
+              <span class="m-flag">${mt.flag}</span>
+            </button>
+          `).join('')}
+        </div>
+        <div class="month-detail-box">
+          <div class="md-top">
+            <span class="md-title">${m.m} · ${m.gz}月${m.wind ? '（起下年风）' : ''}</span>
+            <span class="conf-badge ${m.lvl === 'safe' ? 'tier-3' : (m.lvl === 'danger' ? 'tier-1' : 'tier-2')}" style="${m.lvl === 'safe' ? 'background:var(--accent-soft);color:var(--accent);' : ''}">${m.flag}</span>
+          </div>
+          <div class="md-dates">交节区间：${m.dates}</div>
+          <div class="md-formula">${m.formula}</div>
+          <div class="md-action"><strong>本月实操：</strong>${m.action}</div>
+        </div>
+
+        <div class="dual-state">
+          <div class="state-card is-high">${yr.high}</div>
+          <div class="state-card is-low">${yr.low}</div>
+        </div>
+        <div class="prose-quote is-warn">${yr.love}</div>
+      `;
+    }
+
+    function renderDayunAndSwitches() {
+      const el = document.getElementById('dayunSlot');
+      if (!el) return;
+      const list = expandAllDayun ? REPORT_DATA.dayunList : [REPORT_DATA.dayunList[activeDayunIdx] || REPORT_DATA.dayunList[0]];
+      const curS = REPORT_DATA.switchBranches[activeSwitchIdx] || REPORT_DATA.switchBranches[0];
+      el.innerHTML = `
+        <div class="sec-micro-head" style="margin-bottom:8px;">
+          <span class="sec-micro-title">八步大运</span>
+          <button class="expand-all-btn ${expandAllDayun ? 'is-active' : ''}" data-act="dayun-all" type="button">${expandAllDayun ? '单运速查' : '全展八运'}</button>
+        </div>
+        <div class="dayun-strip">
+          ${REPORT_DATA.dayunList.map((d, idx) => `
+            <button class="dy-pill ${d.isNow ? 'is-now' : ''} ${!expandAllDayun && idx === activeDayunIdx ? 'is-active' : ''}" data-act="dayun" data-idx="${idx}" type="button">
+              <span class="dy-age">${d.age}岁</span>
+              <span class="dy-gz">${d.gz}</span>
+              <span class="dy-tag">${d.tag}</span>
+            </button>
+          `).join('')}
+        </div>
+        ${list.map(d => `
+          <div class="dayun-card">
+            <div class="dayun-card-head">
+              <span class="dayun-card-title">${d.title}</span>
+              ${d.isNow ? '<span class="conf-badge tier-3" style="background:var(--accent-soft);color:var(--accent);">当前大运</span>' : ''}
+            </div>
+            <div class="prose-p" style="margin-bottom:0;">${d.body}</div>
+          </div>
+        `).join('')}
+
+        <div class="sec-micro-head" style="margin-top:18px;">
+          <span class="sec-micro-title">开关地支</span>
+        </div>
+        <div class="switch-row">
+          ${REPORT_DATA.switchBranches.map((s, i) => `
+            <button class="switch-seal ${i === activeSwitchIdx ? 'is-active' : ''}" data-act="switch" data-idx="${i}" type="button">
+              <span class="switch-char">${s.ch}</span>
+              <span class="switch-tag">${s.tag}</span>
+            </button>
+          `).join('')}
+        </div>
+        <div class="info-drawer"><strong style="color:var(--text-1)">${curS.title}</strong>：${curS.desc}</div>
+      `;
+    }
+
+    function renderProseSkeleton() {
+      const root = document.getElementById('proseRoot');
+      const v1 = REPORT_DATA.vol1Base;
+      const lv = REPORT_DATA.love;
+      const cl = REPORT_DATA.currentLuck;
+
+      root.innerHTML = `
+        <section class="prose-chapter" id="ch-base">
+          <div class="chapter-head">
+            <div class="chapter-vol">〇一</div>
+            <h2 class="prose-h2">底盘与续航</h2>
+          </div>
+          <p class="prose-p">${v1.lead}</p>
+          ${v1.paragraphs.map(p => `<p class="prose-p">${p}</p>`).join('')}
+          <blockquote class="prose-quote">${v1.quote}</blockquote>
+        </section>
+
+        <section class="prose-chapter" id="ch-trait">
+          <div class="chapter-head">
+            <div class="chapter-vol">〇二</div>
+            <h2 class="prose-h2">三层性情与思维习惯</h2>
+          </div>
+          <div id="traitSlot"></div>
+        </section>
+
+        <section class="prose-chapter" id="ch-love">
+          <div class="chapter-head">
+            <div class="chapter-vol">〇三</div>
+            <h2 class="prose-h2">亲密关系</h2>
+          </div>
+          <p class="prose-p">${lv.summary}</p>
+          <div class="ledger-block">
+            ${lv.blocks.map(b => `
+              <div class="sub-kv">
+                <div class="sub-kv-k ${b.warn ? 'is-warn' : ''}">${b.k}</div>
+                <div class="sub-kv-v">${b.v}</div>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+
+        <section class="prose-chapter" id="ch-ledger">
+          <div class="chapter-head">
+            <div class="chapter-vol">〇四</div>
+            <h2 class="prose-h2">四笔账</h2>
+          </div>
+          <div id="ledgerSlot"></div>
+        </section>
+
+        <section class="prose-chapter" id="ch-months">
+          <div class="chapter-head">
+            <div class="chapter-vol">〇五</div>
+            <h2 class="prose-h2">大运与近三年流月</h2>
+          </div>
+          <h3 class="prose-h3">${cl.title}</h3>
+          <p class="prose-p">${cl.summary}</p>
+          <div class="half-luck-grid">
+            <div class="half-card">
+              <div class="half-tag">${cl.firstHalf.tag}</div>
+              <div class="half-title">${cl.firstHalf.title}</div>
+              <div class="half-body">${cl.firstHalf.body}</div>
+            </div>
+            <div class="half-card">
+              <div class="half-tag" style="color:var(--warn);">${cl.secondHalf.tag}</div>
+              <div class="half-title">${cl.secondHalf.title}</div>
+              <div class="half-body">${cl.secondHalf.body}</div>
+            </div>
+          </div>
+          <h3 class="prose-h3">近三年流年与十二流月</h3>
+          <div id="yearSlot"></div>
+        </section>
+
+        <section class="prose-chapter" id="ch-dayun">
+          <div class="chapter-head">
+            <div class="chapter-vol">〇六</div>
+            <h2 class="prose-h2">一生大运与开关地支</h2>
+          </div>
+          <div id="dayunSlot"></div>
+        </section>
+
+        <section class="prose-chapter" id="ch-body">
+          <div class="chapter-head">
+            <div class="chapter-vol">〇七</div>
+            <h2 class="prose-h2">身体、建议与边界</h2>
+          </div>
+          <h3 class="prose-h3 is-warn">身体留意</h3>
+          <div class="target-list">
+            ${REPORT_DATA.healthTargets.map(t => `<div class="target-item"><strong>${t.title}</strong>${t.desc}</div>`).join('')}
+          </div>
+          <h3 class="prose-h3">三条建议</h3>
+          <div class="action-list">
+            ${REPORT_DATA.actions.map(a => `<div class="action-item"><strong>${a.title}</strong>${a.body}</div>`).join('')}
+          </div>
+          <div class="boundary-panel">
+            <div class="bp-title">关于边界</div>
+            <div class="bp-row">${REPORT_DATA.boundaryNote}</div>
+          </div>
+          <div class="colophon">
+            如对某段体感有疑问或有具体单事待定，随时反馈复核。
+          </div>
+        </section>
+      `;
+
+      renderTraitsBlock();
+      renderLedgerBlock();
+      renderYearsAndMonths();
+      renderDayunAndSwitches();
+    }
+
+    /* =====================================================================
+       统一事件委派 + 滚动进度条与吸顶章节联动
+    ===================================================================== */
+    readingScreen.addEventListener('click', (e) => {
+      const el = e.target.closest('[data-act]');
+      if (!el) return;
+      const act = el.dataset.act;
+      if (act === 'pillar') {
+        activePillarSel = { type: 'pillar', pillarId: el.dataset.pillar, tagId: null };
+        playTickSound(310, 0.018); renderChartDash();
+      } else if (act === 'tag') {
+        e.stopPropagation();
+        activePillarSel = { type: 'tag', pillarId: el.dataset.pillar, tagId: el.dataset.tag };
+        playTickSound(360, 0.02); renderChartDash();
+      } else if (act === 'wx') {
+        activeWxKey = el.dataset.key;
+        playTickSound(290, 0.016); renderChartDash();
+      } else if (act === 'trait') {
+        expandAllTraits = false; activeTraitId = el.dataset.id; renderTraitsBlock();
+      } else if (act === 'trait-all') {
+        expandAllTraits = !expandAllTraits; renderTraitsBlock();
+      } else if (act === 'ledger') {
+        expandAllLedgers = false; activeLedgerId = el.dataset.id; renderLedgerBlock();
+      } else if (act === 'ledger-all') {
+        expandAllLedgers = !expandAllLedgers; renderLedgerBlock();
+      } else if (act === 'year') {
+        activeYearKey = el.dataset.key;
+        const yr = REPORT_DATA.years.find(y => y.key === activeYearKey);
+        if (yr && typeof yr.defaultMonthIdx === 'number') activeMonthIdx = yr.defaultMonthIdx;
+        else {
+          const safeIdx = yr ? yr.months.findIndex(x => x.lvl === 'safe') : 0;
+          activeMonthIdx = safeIdx >= 0 ? safeIdx : 0;
+        }
+        playTickSound(320, 0.018); renderYearsAndMonths();
+      } else if (act === 'month') {
+        activeMonthIdx = Number(el.dataset.idx);
+        playTickSound(340, 0.02); renderYearsAndMonths();
+      } else if (act === 'dayun') {
+        expandAllDayun = false; activeDayunIdx = Number(el.dataset.idx);
+        playTickSound(300, 0.018); renderDayunAndSwitches();
+      } else if (act === 'dayun-all') {
+        expandAllDayun = !expandAllDayun;
+        playTickSound(300, 0.018); renderDayunAndSwitches();
+      } else if (act === 'switch') {
+        activeSwitchIdx = Number(el.dataset.idx);
+        playTickSound(340, 0.02); renderDayunAndSwitches();
+      }
+    });
+
+    const chapterRail = document.getElementById('chapterRail');
+    const chapterIds = ['ch-base', 'ch-trait', 'ch-love', 'ch-ledger', 'ch-months', 'ch-dayun', 'ch-body'];
+    const progressFill = document.getElementById('readProgressFill');
+
+    function setCurrentRail(id) {
+      chapterRail.querySelectorAll('button[data-target]').forEach(b => {
+        if (b.dataset.target === 'top') return;
+        const on = b.dataset.target === id;
+        b.classList.toggle('is-current', on);
+        if (on) b.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
+      });
+    }
+    chapterRail.addEventListener('click', (e) => {
+      const btn = e.target.closest('button'); if (!btn) return;
+      if (btn.dataset.target === 'top') { readingScreen.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+      const el = document.getElementById(btn.dataset.target);
+      if (el) {
+        setCurrentRail(btn.dataset.target);
+        readingScreen.scrollTo({ top: Math.max(0, el.offsetTop - 98), behavior: 'smooth' });
+      }
+    });
+    readingScreen.addEventListener('scroll', () => {
+      const maxScroll = Math.max(1, readingScreen.scrollHeight - readingScreen.clientHeight);
+      progressFill.style.width = `${Math.min(100, (readingScreen.scrollTop / maxScroll) * 100).toFixed(1)}%`;
+      const sy = readingScreen.scrollTop + 140;
+      let cur = chapterIds[0];
+      for (const id of chapterIds) {
+        const el = document.getElementById(id);
+        if (el && el.offsetTop <= sy) cur = id;
+      }
+      chapterRail.querySelectorAll('button[data-target]').forEach(b => {
+        if (b.dataset.target === 'top') return;
+        b.classList.toggle('is-current', b.dataset.target === cur);
+      });
+    }, { passive: true });
+
+    /* 首次渲染 */
+    renderHeaderAndHammer();
+    renderChartDash();
+    renderProseSkeleton();
+  </script>
+</body>
+</html>
